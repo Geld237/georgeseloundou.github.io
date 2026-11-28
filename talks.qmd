@@ -7,7 +7,7 @@ toc-location: right
 toc-title: "Sur cette page"
 ---
 
-## Colloques internationaux à venir & récents {#colloques}
+## Colloques internationaux récents {#colloques}
 
 ::: {.talk}
 **8ᵉ Entrepreneurship, Innovation and Governance Conference (ENIG)** \

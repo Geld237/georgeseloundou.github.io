@@ -357,3 +357,196 @@ tbody tr:hover {
   .stats-grid { gap: 0.5rem; }
   .stat-card { padding: 1rem 0.5rem; }
 }
+
+/* ---------- Home: quote card ---------- */
+.quote-card {
+  margin: 1.75rem 0 0.5rem;
+  padding: 1.1rem 1.4rem;
+  border-left: 4px solid var(--ge-accent);
+  background: var(--ge-accent-soft);
+  border-radius: 0 8px 8px 0;
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--ge-ink);
+}
+.quote-card p { margin-bottom: 0.4rem; }
+.quote-card .quote-source {
+  display: block;
+  font-style: normal;
+  font-size: 0.88rem;
+  color: var(--ge-ink-soft);
+}
+
+/* ---------- Home: savoir-faire / être / vivre ---------- */
+.savoirs-grid {
+  margin: 1.5rem 0 1rem;
+  gap: 1rem;
+}
+.savoir-card {
+  padding: 1.25rem 1.25rem 0.75rem;
+  background: var(--ge-bg);
+  border: 1px solid var(--ge-line);
+  border-top: 3px solid var(--ge-accent);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+.savoir-card:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+  transform: translateY(-2px);
+}
+.savoir-card .savoir-title {
+  display: block;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  color: var(--ge-accent);
+  margin-bottom: 0.6rem;
+}
+.savoir-card ul {
+  padding-left: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+.savoir-card li {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin-bottom: 0.45rem;
+  color: var(--ge-ink-soft);
+}
+.savoir-card ul { columns: 2; column-gap: 1.75rem; }
+.savoir-card li { break-inside: avoid; }
+@media (max-width: 767.98px) { .savoir-card ul { columns: 1; } }
+
+/* ---------- Home: tabs ---------- */
+.home-tabs { margin-top: 2.5rem; }
+.home-tabs .nav-tabs { border-bottom: 1px solid var(--ge-line); }
+.home-tabs .nav-tabs .nav-link {
+  color: var(--ge-ink-soft) !important;
+  font-weight: 500;
+  border: none;
+  border-bottom: 2px solid transparent;
+}
+.home-tabs .nav-tabs .nav-link.active {
+  color: var(--ge-accent) !important;
+  border-bottom-color: var(--ge-accent);
+  background: transparent;
+}
+.home-tabs .tab-content { padding-top: 1rem; border: none; }
+
+/* ---------- Home: collapsible blocks in the left column ---------- */
+.home-side { margin-top: 1.5rem; text-align: left; }
+.home-side details {
+  border-top: 1px solid var(--ge-line);
+  padding: 0.6rem 0.2rem;
+}
+.home-side details:last-child { border-bottom: 1px solid var(--ge-line); }
+.home-side summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ge-ink);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.home-side summary::-webkit-details-marker { display: none; }
+.home-side summary::after { content: "+"; color: var(--ge-accent); font-weight: 700; }
+.home-side details[open] summary::after { content: "–"; }
+.home-side details[open] summary { color: var(--ge-accent); margin-bottom: 0.5rem; }
+.home-side details p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--ge-ink-soft);
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Fixes: side column width, responsive tables ---------- */
+.quarto-about-trestles .about-entity .home-side.in-sidebar {
+  width: 100%;
+  max-width: 20rem;
+  margin: 1.75rem auto 0;
+}
+.home-side:not(.in-sidebar) { margin-top: 2rem; }
+.home-side summary { gap: 0.75rem; }
+main table, #quarto-document-content table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* ===== Home: sober academic layout (jolla) ===== */
+.quarto-about-jolla .about-entity { margin-bottom: 1.5rem; }
+.quarto-about-jolla .about-entity .about-image { border: none; box-shadow: none; }
+.quarto-about-jolla .about-entity .about-link {
+  border: none; background: none; padding: 0.2rem 0.5rem;
+  font-size: 0.88rem; color: var(--ge-muted);
+}
+.quarto-about-jolla .about-entity .about-link:hover { color: var(--ge-accent); background: none; }
+.quarto-about-jolla .about-contents { max-width: 40rem; margin: 0 auto; }
+.quarto-about-jolla .lead { font-size: 1.12rem; color: var(--ge-ink); }
+
+.savoirs-list { margin: 2rem 0 1.5rem; }
+.savoirs-list p {
+  display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem;
+  padding: 0.7rem 0; margin: 0; border-top: 1px solid var(--ge-line);
+}
+.savoirs-list p:last-child { border-bottom: 1px solid var(--ge-line); }
+.savoirs-list .sv-label { font-weight: 600; color: var(--ge-ink); }
+.savoirs-list .sv-text { color: var(--ge-ink-soft); }
+@media (max-width: 575.98px) {
+  .savoirs-list p { grid-template-columns: 1fr; gap: 0.2rem; }
+}
+
+.home-more { display: flex; flex-wrap: wrap; gap: 0 1.75rem; margin-top: 1.5rem; }
+.home-more details { flex: 0 0 auto; }
+.home-more details[open] { flex: 1 0 100%; order: 10; }
+.home-more summary {
+  cursor: pointer; list-style: none; font-size: 0.9rem;
+  color: var(--ge-muted); padding: 0.3rem 0;
+}
+.home-more summary::-webkit-details-marker { display: none; }
+.home-more summary::after { content: " ↓"; font-size: 0.8rem; }
+.home-more details[open] summary { color: var(--ge-accent); }
+.home-more details[open] summary::after { content: " ↑"; }
+.home-more details p { font-size: 0.9rem; color: var(--ge-ink-soft); margin: 0.35rem 0; }
+.quarto-about-jolla .savoirs-list p, .quarto-about-jolla .home-more details p { text-align: left; }
+.quarto-about-jolla .home-more { justify-content: center; }
+.quarto-about-jolla .about-links { border-top: none !important; }
+.quarto-about-jolla .about-link {
+  border: none !important; background: none !important; box-shadow: none !important;
+  padding: 0.2rem 0.55rem !important; font-size: 0.88rem; color: var(--ge-muted) !important;
+}
+.quarto-about-jolla .about-link:hover { color: var(--ge-accent) !important; }
+.quarto-about-jolla hr, .quarto-about-jolla .about-sep { display: none; }
+.quarto-about-jolla .about-entity .about-subtitle, .quarto-about-jolla .subtitle { text-align: center; }
+@media (max-width: 767.98px) {
+  .quarto-about-jolla .about-links { display: flex !important; flex-direction: row !important; flex-wrap: wrap; justify-content: center; }
+  .quarto-about-jolla .about-link { width: auto !important; font-size: 0.85rem; }
+}
+
+/* ===== Inner pages: same sober academic style as home ===== */
+.publication, .talk {
+  border-left: none; padding: 0.85rem 0; margin: 0;
+  border-bottom: 1px solid var(--ge-line);
+}
+.publication:hover, .talk:hover { border-left: none; }
+.publication-wip, .news-list { border-left: none; padding-left: 0; }
+.tags {
+  background: none; padding: 0; border-radius: 0;
+  font-size: 0.8rem; color: var(--ge-muted); letter-spacing: 0;
+}
+.callout, .callout-note {
+  border: none !important; background: none !important; box-shadow: none !important;
+  padding-left: 0 !important; font-size: 0.88rem; color: var(--ge-muted);
+}
+.callout .callout-icon-container { display: none; }
+h2 { border-bottom: none; }
+.btn-link-primary, .btn-link-secondary {
+  background: none !important; color: var(--ge-accent) !important;
+  border: none; border-bottom: 1px solid var(--ge-accent) !important; border-radius: 0;
+  padding: 0.1rem 0; font-size: 0.95rem;
+}
+.btn-link-primary:hover, .btn-link-secondary:hover { background: none !important; opacity: 0.75; }
+.cv-download { text-align: left; margin: 1.25rem 0 2rem; }
+.cv-download a { margin-right: 1.25rem; }

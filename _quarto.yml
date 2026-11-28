@@ -13,7 +13,7 @@ project:
 
 website:
   title: "Georges Eloundou"
-  description: "Économiste appliqué · Qualifié MCF Section 5 CNU · Sorbonne Paris Nord"
+  description: "Économie du développement · Management international · Qualifié MCF Section 5 CNU · Sorbonne Paris Nord"
   site-url: https://geld237.github.io/georgeseloundou.github.io/
   open-graph: true
   twitter-card: true
@@ -56,7 +56,7 @@ website:
 
   page-footer:
     left: "© 2026 Georges Ngnouwal Eloundou"
-    center: "Construit avec [Quarto](https://quarto.org)"
+    center: "[Quarto](https://quarto.org)"
     right:
       - icon: envelope
         href: "mailto:g.eloundou@univ-paris13.fr"

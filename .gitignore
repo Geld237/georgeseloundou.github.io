@@ -2,6 +2,7 @@
 /.quarto/
 *.html
 !index.html
+!assets/lang-switcher.html
 .DS_Store
 Thumbs.db
 *.log

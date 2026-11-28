@@ -1,66 +1,67 @@
 ---
-title: "Enseignement"
-subtitle: "400+ heures équivalent TD depuis 2021"
-pagetitle: "Enseignement — Georges Ngnouwal Eloundou"
+title: "Teaching"
+subtitle: "400+ hours of teaching (TD equivalent) since 2021"
+pagetitle: "Teaching — Georges Ngnouwal Eloundou"
+lang: en
 toc: true
 toc-location: right
-toc-title: "Sur cette page"
+toc-title: "On this page"
 ---
 
-## Approche pédagogique
+## Teaching philosophy
 
 ::: {.lead}
-Plus de **400 heures équivalent TD** dispensées depuis 2021, sur des publics variés (Licence, BUT, Bachelor finance) en France et au Cameroun.
+More than **400 hours of teaching (TD equivalent)** since 2021, delivered to a variety of audiences (Licence, BUT, Bachelor in finance) in France and Cameroon.
 :::
 
-Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entrepreneuriaux et le tutorat de soutenances SAE. Cours actuels alignés sur les codes des business schools : **entrepreneuriat, management, accompagnement du changement, business plan, finance de marché**.
+Active pedagogy based on case studies, mentoring of entrepreneurial projects and supervision of SAE final-year defences. Current courses are aligned with business school standards: **entrepreneurship, management, change management, business plan, financial markets**.
 
 ---
 
 ## IUT de Villetaneuse — Sorbonne Paris Nord {#iut}
 
-*Département Management — ATER (2025–2026), Vacataire (2024–2025)*
+*Management Department — ATER (2025–2027), Adjunct (2024–2025)*
 
-| Année | Niveau | Cours | Vol. (h) | Effectif |
-|-------|--------|-------|---------:|---------:|
-| 2025–26 | BUT3 GEII | Entrepreneuriat (4 groupes) | 60 | 103 |
-| 2025–26 | BUT3 GEMA | Accompagnement du changement | 20 | 38 |
-| 2025–26 | BUT3 GEMA | Management des activités / relations commerciales | 50 | 38 |
+| Year | Level | Course | Hours | Class size |
+|------|-------|--------|------:|-----------:|
+| 2025–26 | BUT3 GEII | Entrepreneurship (4 groups) | 60 | 103 |
+| 2025–26 | BUT3 GEMA | Change management | 20 | 38 |
+| 2025–26 | BUT3 GEMA | Business activities and commercial relations management | 50 | 38 |
 | 2025–26 | BUT3 GMIE | Management | 12 | 15 |
-| 2025–26 | BUT3 GEMA | Projet personnel et professionnel | 2 | 23 |
-| 2025–26 | BUT2 GEMA | Outils et pilotage : Business Plan | 14 | 10 |
-| 2025–26 | BUT1 GEII | Gestion de projet | 25 | 28 |
-| 2025–26 | BUT1 GEMA | Jury de soutenance SAE | 4 | — |
-| 2024–25 | BUT3 GEMA | Accompagnement du changement | 10 | 12 |
+| 2025–26 | BUT3 GEMA | Personal and professional project | 2 | 23 |
+| 2025–26 | BUT2 GEMA | Tools and steering: Business Plan | 14 | 10 |
+| 2025–26 | BUT1 GEII | Project management | 25 | 28 |
+| 2025–26 | BUT1 GEMA | SAE defence jury | 4 | — |
+| 2024–25 | BUT3 GEMA | Change management | 10 | 12 |
 
 ---
 
 ## Yaoundé School of Economics and Management {#yseme}
 
-*Département Finance — 2022–2024*
+*Finance Department — 2022–2024*
 
-| Année | Niveau | Cours | Vol. (h) | Effectif |
-|-------|--------|-------|---------:|---------:|
-| 2022–24 | Bachelor 3 | Évaluation des actifs financiers | 30 | 15 |
-| 2022–24 | Bachelor 3 | Gestion de portefeuille | 30 | 15 |
+| Year | Level | Course | Hours | Class size |
+|------|-------|--------|------:|-----------:|
+| 2022–24 | Bachelor 3 | Financial asset valuation | 30 | 15 |
+| 2022–24 | Bachelor 3 | Portfolio management | 30 | 15 |
 
 ---
 
 ## Institut Universitaire des Sciences et Techniques de Yaoundé {#iusty}
 
-| Année | Niveau | Cours | Vol. (h) | Effectif |
-|-------|--------|-------|---------:|---------:|
-| 2022–23 | Licence 1 | Économie générale | 30 | 200 |
+| Year | Level | Course | Hours | Class size |
+|------|-------|--------|------:|-----------:|
+| 2022–23 | Licence 1 | General economics | 30 | 200 |
 
 ---
 
-## Monitorat — Universités de Dschang et Yaoundé II {#monitorat}
+## Teaching assistant — Universities of Dschang and Yaoundé II {#ta}
 
-*Travaux dirigés (2018–2023) :* macroéconomie, microéconomie, statistiques, économie industrielle.
+*Tutorials (2018–2023):* macroeconomics, microeconomics, statistics, industrial economics.
 
 ---
 
-## Encadrement & jurys
+## Supervision & juries
 
-- Tutorat de projets entrepreneuriaux et accompagnement de soutenances SAE (BUT3, IUT Villetaneuse).
-- Jurys de soutenance SAE (BUT1).
+- Mentoring of entrepreneurial projects and supervision of SAE final-year defences (BUT3, IUT Villetaneuse).
+- SAE defence jury member (BUT1).
