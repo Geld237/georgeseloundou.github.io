@@ -1,30 +1,29 @@
 ---
-title: "Research"
-subtitle: "Publications, working papers and reports"
-pagetitle: "Research — Georges Ngnouwal Eloundou"
-lang: en
+title: "Recherche"
+subtitle: "Publications, working papers et rapports"
+pagetitle: "Recherche — Georges Ngnouwal Eloundou"
 toc: true
 toc-location: right
-toc-title: "On this page"
+toc-title: "Sur cette page"
 ---
 
-## Summary
+## Résumé
 
 ::: {.lead}
-18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 7 working papers · 1 book chapter · 6 expert reports · 6 international conference presentations.
+18 articles dans des revues à comité de lecture (dont 8 CNU B et 6 CNU C) · 7 working papers · 1 chapitre d'ouvrage · 6 rapports d'expertise · 6 communications en colloques internationaux.
 :::
 
-Publications below are organised **by research theme** rather than chronologically. For the chronological list, see the [CV](cv.qmd).
+Les publications ci-dessous sont organisées **par axe thématique** plutôt que par ordre chronologique. Pour la liste chronologique complète, voir le [CV](cv.qmd).
 
 ::: {.callout-note appearance="minimal"}
-**Ranking legend** — *CNU B/C*: French HCERES Section 5 ranking · *ABS 1–4*: Academic Journal Guide (Chartered Association of Business Schools) · *CNRS 3/4*: French CNRS Section 37 ranking.
+**Légende des classements** — *CNU B/C* : classement HCERES Section 5 · *ABS 1–4* : Academic Journal Guide (Chartered Association of Business Schools) · *CNRS 3/4* : classement CNRS Section 37.
 :::
 
 ---
 
-## Information technologies & social media {#ict}
+## Technologies de l'information & médias sociaux {#tic}
 
-ICT diffusion, social media, and their effects on growth, well-being, remittances and political participation.
+Diffusion des TIC, médias sociaux, et leurs effets sur la croissance, le bien-être, les transferts de fonds et la participation politique.
 
 ::: {.publication}
 **Does social media foster informality in developing countries?** \
@@ -47,7 +46,7 @@ ICT diffusion, social media, and their effects on growth, well-being, remittance
 ::: {.publication}
 **In pursuit of happiness in developing countries: does the diffusion of ICT matter?** \
 *Economics Bulletin*, 43(4), 1730–1740, 2023. \
-[CNU B · CNRS 3]{.tags} · [[Link](https://econpapers.repec.org/article/eblecbull/eb22-00799.htm)]{.links}
+[CNU B · CNRS 3]{.tags} · [[Lien](https://econpapers.repec.org/article/eblecbull/eb22-00799.htm)]{.links}
 :::
 
 ::: {.publication}
@@ -64,9 +63,9 @@ ICT diffusion, social media, and their effects on growth, well-being, remittance
 
 ---
 
-## Energy, poverty & well-being {#energy}
+## Énergie, pauvreté & bien-être {#energie}
 
-Energy poverty, electricity access, internal conflicts, and their effects on the informal economy, well-being and entrepreneurship.
+Précarité énergétique, accès à l'électricité, conflits internes, et leurs effets sur l'économie informelle, le bien-être et l'entrepreneuriat.
 
 ::: {.publication}
 **Energy poverty and entrepreneurship: evidence from Sub-Saharan Africa** \
@@ -83,7 +82,7 @@ Energy poverty, electricity access, internal conflicts, and their effects on the
 ::: {.publication}
 **Is access to electricity a relevant determinant of happiness in developing countries?** \
 *The Journal of Energy and Development*, 2023. \
-[CNU B · CNRS 3]{.tags} · [[Link](https://www.jstor.org/stable/27284853)]{.links}
+[CNU B · CNRS 3]{.tags} · [[Lien](https://www.jstor.org/stable/27284853)]{.links}
 :::
 
 ::: {.publication}
@@ -94,9 +93,9 @@ Energy poverty, electricity access, internal conflicts, and their effects on the
 
 ---
 
-## Entrepreneurship & informal economy {#entrepreneurship}
+## Entrepreneuriat & économie informelle {#entrepreneuriat}
 
-Entrepreneurial resilience, determinants of informality, institutional dynamics.
+Résilience entrepreneuriale, déterminants de l'informalité, dynamiques institutionnelles.
 
 ::: {.publication}
 **Linking country stability and informality: empirical evidence from developing countries** \
@@ -106,9 +105,9 @@ Entrepreneurial resilience, determinants of informality, institutional dynamics.
 
 ---
 
-## Women's empowerment & public policy {#women}
+## Empowerment des femmes & politiques publiques {#femmes}
 
-Foreign direct investment, environmental policies and women's political participation.
+Investissements directs étrangers, politiques environnementales et participation politique des femmes.
 
 ::: {.publication}
 **The intensive role of FDI on women's empowerment in developing countries** \
@@ -119,14 +118,14 @@ Foreign direct investment, environmental policies and women's political particip
 ::: {.publication}
 **Good or bad? Environmental policy and women's political empowerment in developing countries** \
 *Economics Bulletin*, 2025. \
-[CNU B · CNRS 3]{.tags} · [[Link](https://econpapers.repec.org/article/eblecbull/eb-23-00209.htm)]{.links}
+[CNU B · CNRS 3]{.tags} · [[Lien](https://econpapers.repec.org/article/eblecbull/eb-23-00209.htm)]{.links}
 :::
 
 ---
 
-## Growth, FDI & structural policies {#growth}
+## Croissance, IDE & politiques structurelles {#croissance}
 
-Infrastructure, decentralisation, nation branding, FDI in times of crisis, industrialisation.
+Infrastructures, décentralisation, image-nation, IDE en temps de crise, industrialisation.
 
 ::: {.publication}
 **Rethinking intellectual property for sustainability in OAPI member states: linear and nonlinear relationships** \
@@ -137,7 +136,7 @@ Infrastructure, decentralisation, nation branding, FDI in times of crisis, indus
 ::: {.publication}
 **Can we build inclusion in Africa? The key role of infrastructure** \
 *Economics Bulletin*, 46(1), 2026. \
-[CNU B · CNRS 3]{.tags} · [[Link](http://www.accessecon.com/Pubs/EB/2026/Volume46/EB-26-V46-I1-P1.pdf)]{.links}
+[CNU B · CNRS 3]{.tags} · [[Lien](http://www.accessecon.com/Pubs/EB/2026/Volume46/EB-26-V46-I1-P1.pdf)]{.links}
 :::
 
 ::: {.publication}
@@ -160,7 +159,7 @@ Infrastructure, decentralisation, nation branding, FDI in times of crisis, indus
 
 ---
 
-## Work in progress (submissions & revisions) {#wip}
+## Travaux en cours (soumissions & révisions) {#wip}
 
 ::: {.publication-wip}
 - **What makes women entrepreneurs in the informal sector resilient?** — *International Journal of Entrepreneurial Behaviour and Research* [ABS 3]{.tags}
@@ -172,17 +171,17 @@ Infrastructure, decentralisation, nation branding, FDI in times of crisis, indus
 
 ---
 
-## Book chapter {#chapter}
+## Chapitre d'ouvrage {#chapitre}
 
 ::: {.publication}
-**What are the relevant determinants of fragility in developing countries?** \
+**Quels sont les déterminants pertinents des fragilités des pays en développement ?** \
 In B. E. Ongo Nkoa (Coord.), *Le développement économique à la croisée des réflexions : illustrations par des données africaines*. Éditions Cheikh Anta Diop, 2024. \
-[Collective volume · 46 contributors · 700 pages]{.tags}
+[Ouvrage collectif · 46 contributeurs · 700 pages]{.tags}
 :::
 
 ---
 
-## Published working paper {#wp}
+## Working paper publié {#wp}
 
 ::: {.publication}
 **Does infrastructure development contribute to poverty reduction in Sub-Saharan Africa?** \
@@ -191,32 +190,32 @@ SSRN Working Paper, 2022. [[SSRN](https://ssrn.com/abstract=4397985)]{.links}
 
 ---
 
-## Research reports & expertise {#reports}
+## Rapports de recherche & expertise {#rapports}
 
 ::: {.publication}
-**Assessment of socio-economic impacts of climate change on populations in the Nyong peripheral region** — Republic of Cameroon, 2026. *Coordination: Désiré Avom.*
+**Évaluation des impacts socio-économiques des changements climatiques sur les populations vivant en périphérie du Nyong** — République du Cameroun, 2026. *Coordination : Désiré Avom.*
 :::
 
 ::: {.publication}
-**Skills for mining in Central Africa** — Chapter 3 of the report *Africa's Sustainable Development Dynamics 2024: Skills, Jobs and Productivity*. OECD & African Union Commission, 2024. *Coordination: B. E. Ongo Nkoa.*
+**Compétences sur l'exploitation minière en Afrique centrale** — Chapitre 3 du rapport *Dynamiques du développement durable en Afrique 2024 : compétences, emplois et productivité*. OCDE & Commission de l'Union Africaine, 2024. *Coordination : B. E. Ongo Nkoa.*
 :::
 
 ::: {.publication}
-**Citizen Report Cards — Public services assessment** (water, health, education, municipal services). PNDP, 2023. Municipalities of Njimom, Santchou, Fongo-Tongo, Penka-Michel.
+**Citizen Report Cards — Évaluation des services publics** (eau, santé, éducation, services communaux). PNDP, 2023. Communes de Njimom, Santchou, Fongo-Tongo, Penka-Michel.
 :::
 
 ::: {.publication}
-**Residents' perception of CSR projects by foreign companies** (Batchenga and Ntui sites). Cabinet d'Étude Multipolaire, 2023.
+**Perception des riverains des projets publics — RSE des entreprises étrangères** (sites de Batchenga et Ntui). Cabinet d'Étude Multipolaire, 2023.
 :::
 
 ::: {.publication}
-**Opportunities and constraints toward successful integration** — Mid-term SDG assessment in Central Africa. UNDP.
+**Opportunités et contraintes vers une intégration réussie** — Évaluation à mi-parcours des ODD en Afrique centrale. PNUD.
 :::
 
 ---
 
-## Editorial activity
+## Activité éditoriale
 
-Regular reviewer for: *Journal of International Development* [ABS 2]{.tags}, *Journal of the Knowledge Economy* [ABS 1]{.tags}, *African Development Review*, *The Bottom Line*, *Applied Economics Letters* [ABS 1]{.tags}, *World Development Perspectives*, *Economics Bulletin*, *Politics and Policy* [ABS 3]{.tags}, *South African Journal of Economics* [ABS 1]{.tags}, *Review of Development Economics* [ABS 2]{.tags}, *Journal of Entrepreneurship in Emerging Economies* [ABS 1]{.tags}, *Australian Economic Papers* [ABS 1]{.tags}.
+Reviewer régulier pour : *Journal of International Development* [ABS 2]{.tags}, *Journal of the Knowledge Economy* [ABS 1]{.tags}, *African Development Review*, *The Bottom Line*, *Applied Economics Letters* [ABS 1]{.tags}, *World Development Perspectives*, *Economics Bulletin*, *Politics and Policy* [ABS 3]{.tags}, *South African Journal of Economics* [ABS 1]{.tags}, *Review of Development Economics* [ABS 2]{.tags}, *Journal of Entrepreneurship in Emerging Economies* [ABS 1]{.tags}, *Australian Economic Papers* [ABS 1]{.tags}.
 
-**Editorial board member** — CEREG, University of Yaoundé II (since 2022).
+**Membre du comité de rédaction** — CEREG, Université de Yaoundé II (depuis 2022).

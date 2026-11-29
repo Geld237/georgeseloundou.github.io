@@ -1,6 +1,7 @@
 ---
 title: "Curriculum Vitae"
 pagetitle: "CV — Georges Ngnouwal Eloundou"
+description-meta: "CV of Georges Eloundou: development economics and international management, Université Sorbonne Paris Nord (CEPN)."
 lang: en
 toc: true
 toc-location: right
@@ -13,6 +14,10 @@ toc-title: "Sections"
 :::
 
 ## Education {#education}
+
+**2026 — PhD in Management (international management)** \
+*Entrepreneurship at the margin of the regulatory framework: institutions, valorisation and emigration* \
+Université Sorbonne Paris Nord, CEPN (UR 7234), ERASME team
 
 **2024 — PhD in Economics** \
 *Public policy analysis · Mathematical economics* \
@@ -31,7 +36,7 @@ University of Yaoundé II
 
 ## Current & recent positions {#positions}
 
-**2025–2026 — Teaching and Research Fellow (ATER)** \
+**2025–2027 — Teaching and Research Fellow (ATER)** \
 IUT de Villetaneuse, Université Sorbonne Paris Nord
 
 **2024–2025 — Adjunct Lecturer (Fixed-term)** \
@@ -51,6 +56,7 @@ CEREG, University of Yaoundé II
 ## Awards & qualifications {#awards}
 
 - **Qualification as Associate Professor (Maître de Conférences), CNU Section 5 — Economics** (2026)
+- **Shortlisted and interviewed for 3 Associate Professor (Maître de Conférences) positions**, CNU Section 05 (Economics), 2025–2026 recruitment campaign
 - **PhD with Highest Honours** (Mention Très Honorable, 2024)
 - **Erasmus Mundus Scholarship Laureate** (2018)
 
@@ -60,9 +66,9 @@ CEREG, University of Yaoundé II
 
 | Type | Total | Detail |
 |------|------:|--------|
-| Peer-reviewed journal articles | 18 | 8 CNU B · 6 CNU C · 3 NC |
+| Peer-reviewed journal articles | 18 | incl. 8 CNU B · 6 CNU C |
 | Working papers | 7 | 1 published |
-| Book chapter | 1 | Éditions Cheikh Anta Diop (2023) |
+| Book chapter | 1 | Éditions Cheikh Anta Diop (2024) |
 | Research reports | 6 | PNDP, OECD-AU, CSR |
 | International conference presentations | 6 | France, Cameroon, Morocco |
 | Seminars, workshops, study days | 9 | — |
@@ -88,6 +94,7 @@ CEREG, University of Yaoundé II
 - **LAREFA** — University of Dschang
 - **CERAPE** — Centre for Studies and Research
 - **ACEDA** — Association of Researchers in Applied Development Economics
+- **AEGC** — Association of Economists and Managers of Cameroon
 
 ---
 

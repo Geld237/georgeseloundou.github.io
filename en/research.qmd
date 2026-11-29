@@ -11,7 +11,7 @@ toc-title: "On this page"
 ## Summary
 
 ::: {.lead}
-18 peer-reviewed articles (8 CNU B · 6 CNU C · 3 ABS) · 7 working papers · 1 book chapter · 6 expert reports · 6 international conference presentations.
+18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 7 working papers · 1 book chapter · 6 expert reports · 6 international conference presentations.
 :::
 
 Publications below are organised **by research theme** rather than chronologically. For the chronological list, see the [CV](cv.qmd).
@@ -129,6 +129,12 @@ Foreign direct investment, environmental policies and women's political particip
 Infrastructure, decentralisation, nation branding, FDI in times of crisis, industrialisation.
 
 ::: {.publication}
+**Rethinking intellectual property for sustainability in OAPI member states: linear and nonlinear relationships** \
+*Review of Development Economics*, 2026. \
+[ABS 2]{.tags}
+:::
+
+::: {.publication}
 **Can we build inclusion in Africa? The key role of infrastructure** \
 *Economics Bulletin*, 46(1), 2026. \
 [CNU B · CNRS 3]{.tags} · [[Link](http://www.accessecon.com/Pubs/EB/2026/Volume46/EB-26-V46-I1-P1.pdf)]{.links}
@@ -148,7 +154,7 @@ Infrastructure, decentralisation, nation branding, FDI in times of crisis, indus
 
 ::: {.publication}
 **Foreign direct investment resilience during times of crisis: a comparative analysis between selected Eastern European and African countries** \
-*International Politics*, 2023. \
+*Međunarodna politika (International Politics)*, 74(1189), 2023. \
 [[DOI](https://doi.org/10.18485/iipe_mp.2023.74.1189.4)]{.links}
 :::
 
@@ -158,7 +164,6 @@ Infrastructure, decentralisation, nation branding, FDI in times of crisis, indus
 
 ::: {.publication-wip}
 - **What makes women entrepreneurs in the informal sector resilient?** — *International Journal of Entrepreneurial Behaviour and Research* [ABS 3]{.tags}
-- **Intellectual property and sustainable development** — *Review of Development Economics* [ABS 3]{.tags}
 - **Institution, natural resources and inequality** — *Resources Policy* [ABS 2]{.tags}
 - **Do social media improve entrepreneurship in developing economies?** — *The Journal of Entrepreneurship* [ABS 1]{.tags}
 - **Effect of entrepreneurship on irregular migration: does regulation matter?**

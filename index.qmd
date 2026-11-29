@@ -1,12 +1,11 @@
 ---
 title: "Georges Eloundou"
-subtitle: "Development Economics · International Management · Sorbonne Paris Nord"
-pagetitle: "Georges Eloundou — Development Economics and International Management"
-description-meta: "Personal website of Georges Eloundou, development economist and international management researcher, Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord), researcher at CEPN. Development economics, international management, entrepreneurship, informality, energy and digital technologies in Africa."
-lang: en
+subtitle: "Économie du développement · Management international · Sorbonne Paris Nord"
+pagetitle: "Georges Eloundou — Économie du développement et management international"
+description-meta: "Page personnelle de Georges Eloundou, économiste du développement et chercheur en management international, ATER à l'IUT de Villetaneuse (Sorbonne Paris Nord), chercheur au CEPN. Économie du développement, management international, entrepreneuriat, informalité, énergie et technologies numériques en Afrique."
 about:
   template: jolla
-  image: ../assets/profile.jpg
+  image: assets/profile.jpg
   image-shape: round
   image-width: 11em
   links:
@@ -27,59 +26,59 @@ about:
       href: https://www.researchgate.net/profile/Georges-Ngnouwal-Eloundou
     - icon: file-earmark-pdf
       text: CV (PDF)
-      href: ../assets/cv-eloundou-en.pdf
+      href: assets/cv-eloundou-fr.pdf
 ---
 
 ::: {.lead}
-Hello, I'm Georges. A development economist and international management researcher, I study how African economies transform, and how their entrepreneurs act, often at the margin of the rules.
+Bonjour, je suis Georges. Économiste du développement et chercheur en management international, j'étudie comment les économies africaines se transforment, et comment leurs entrepreneurs agissent, souvent en marge des règles.
 :::
 
-Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord), researcher at CEPN and CEREG. PhD in Economics, completing a doctorate in Management. Two theses: I clearly enjoy defences.
+ATER à l'IUT de Villetaneuse (Sorbonne Paris Nord), chercheur au CEPN et au CEREG. Docteur en sciences économiques, je termine un doctorat en sciences de gestion. Deux thèses : j'aime visiblement les soutenances.
 
 ::: {.savoirs-list}
-[Know-how]{.sv-label} [Econometrics (panel, ARDL, VAR, VECM), field surveys, teaching management and entrepreneurship.]{.sv-text}
+[Savoir-faire]{.sv-label} [Économétrie (panel, ARDL, VAR, VECM), enquêtes de terrain, enseignement du management et de l'entrepreneuriat.]{.sv-text}
 
-[Character]{.sv-label} [Rigour, curiosity, listening. I say what the data show, and what they do not.]{.sv-text}
+[Savoir-être]{.sv-label} [Rigueur, curiosité, écoute. Je dis ce que les données montrent, et ce qu'elles ne montrent pas.]{.sv-text}
 
-[Social skills]{.sv-label} [Between Cameroon and France, bilingual, a team player, and in good humour even when a regression refuses to converge.]{.sv-text}
+[Savoir-vivre]{.sv-label} [Entre le Cameroun et la France, bilingue, esprit d'équipe, et de bonne humeur même quand une régression refuse de converger.]{.sv-text}
 :::
 
 ::: {#home-side .home-more}
 
 <details>
-<summary>News</summary>
+<summary>Actualités</summary>
 
-**October 2026**: member of the organising committee of the AEGC Scientific Colloquium and the Cameroon Economics and Management Prize Award (CEMPRA), Yaoundé.
+**Octobre 2026** : membre du comité d'organisation du Colloque scientifique et du Cameroon Economics and Management Prize Award (CEMPRA) de l'AEGC, Yaoundé.
 
-**October 2026**: Secondary Proposer of the COST Action proposal *WISE: Wider Impact through Scalable Entrepreneurship in Higher Education* (submitted).
+**Octobre 2026** : co-proposant de la proposition d'Action COST *WISE : Wider Impact through Scalable Entrepreneurship in Higher Education* (soumise).
 
-**2026**: member of the organising committee of the ICDE 2027 conference, Rennes.
+**2026** : membre du comité d'organisation de la conférence ICDE 2027, Rennes.
 
-**2026**: paper presented at the ICDE conference, Université Rouen Normandie.
+**2026** : communication à la conférence ICDE, Université Rouen Normandie.
 
-**June 2026**: paper accepted at the 8th ENIG Conference (EDC Paris Business School).
+**Juin 2026** : communication acceptée à la 8ᵉ ENIG Conference (EDC Paris Business School).
 
-**June 2026**: co-author of a report for the Republic of Cameroon on the socio-economic impacts of climate change in the Nyong peripheral region.
+**Juin 2026** : co-auteur d'un rapport pour la République du Cameroun sur les impacts socio-économiques du changement climatique en périphérie du Nyong.
 
-**May 2026**: qualification as Associate Professor (Maître de Conférences), CNU Section 5 (Economics).
+**Mai 2026** : qualification CNU Section 5 (Sciences économiques).
 
-**2026**: co-organiser of the session *"Informal, inclusive and sustainable entrepreneurship"* at the 18th CIFEPME (Brussels).
+**2026** : co-organisation de la session « Entrepreneuriat informel, inclusif et durable » au 18ᵉ CIFEPME (Bruxelles).
 
 </details>
 
 <details>
 <summary>Affiliations</summary>
 
-**France**: [CEPN](https://cepn.univ-paris13.fr/) (Sorbonne Paris Nord, UR 7234) · AEI (Academy of Entrepreneurship and Innovation) · AFEDEV (French Association of Development Economists) · [S4ICE](https://s4ice.org/our-team/)
+**France** : [CEPN](https://cepn.univ-paris13.fr/) (Sorbonne Paris Nord, UR 7234) · AEI (Académie de l'Entrepreneuriat et de l'Innovation) · AFEDEV (Association Française des Économistes du Développement) · [S4ICE](https://s4ice.org/our-team/)
 
-**Cameroon**: CEREG (University of Yaoundé II) · LAREFA (University of Dschang) · CERAPE · ACEDA · AEGC
+**Cameroun** : CEREG (Université de Yaoundé II) · LAREFA (Université de Dschang) · CERAPE · ACEDA · AEGC
 
 </details>
 
 <details>
-<summary>In numbers</summary>
+<summary>En chiffres</summary>
 
-18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 6 expert reports (OECD-AU, UNDP, PNDP) · 100+ citations and 8,000+ reads on ResearchGate · 400+ teaching hours.
+18 articles à comité de lecture (dont 8 CNU B et 6 CNU C) · 6 rapports d'expertise (OCDE-UA, PNUD, PNDP) · plus de 100 citations et 8 000 lectures sur ResearchGate · plus de 400 heures d'enseignement.
 
 </details>
 

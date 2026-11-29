@@ -1,127 +1,126 @@
 ---
 title: "Curriculum Vitae"
 pagetitle: "CV — Georges Ngnouwal Eloundou"
-description-meta: "CV of Georges Eloundou: development economics and international management, Université Sorbonne Paris Nord (CEPN)."
-lang: en
+description-meta: "CV de Georges Eloundou : économie du développement et management international, Université Sorbonne Paris Nord (CEPN)."
 toc: true
 toc-location: right
 toc-title: "Sections"
 ---
 
 ::: {.cv-download}
-[Download CV in English (PDF)](../assets/cv-eloundou-en.pdf){.btn-link-primary} &nbsp;
-[Télécharger le CV en français (PDF)](../assets/cv-eloundou-fr.pdf){.btn-link-secondary}
+[Télécharger le CV en français (PDF)](assets/cv-eloundou-fr.pdf){.btn-link-primary} &nbsp;
+[Download CV in English (PDF)](assets/cv-eloundou-en.pdf){.btn-link-secondary}
 :::
 
-## Education {#education}
+## Formation {#formation}
 
-**2026 — PhD in Management (international management)** \
-*Entrepreneurship at the margin of the regulatory framework: institutions, valorisation and emigration* \
-Université Sorbonne Paris Nord, CEPN (UR 7234), ERASME team
+**2026 — Doctorat en Sciences de gestion (management international)** \
+*Entreprendre à la marge du cadre réglementaire : institutions, valorisations et émigration* \
+Université Sorbonne Paris Nord, CEPN (UR 7234), équipe ERASME
 
-**2024 — PhD in Economics** \
-*Public policy analysis · Mathematical economics* \
-University of Dschang, CERME — *Mention Très Honorable* (with highest honours)
+**2024 — Doctorat (PhD) en Sciences économiques** \
+*Analyse des politiques publiques · Économie mathématique* \
+Université de Dschang, CERME — Mention Très Honorable
 
-**2019 — Master II — Money, Banking, Finance and Insurance** \
-University of Rennes I
+**2019 — Master II — Monnaie, Banque, Finance et Assurance** \
+Université de Rennes I
 
-**2018 — Master II — Economic and Financial Engineering** \
-University of Yaoundé II
+**2018 — Master II — Ingénierie économique et financière** \
+Université de Yaoundé II
 
-**2016 — Bachelor — Economics and Management** \
-University of Yaoundé II
+**2016 — Licence — Sciences économiques et de gestion** \
+Université de Yaoundé II
 
 ---
 
-## Current & recent positions {#positions}
+## Positions actuelles & récentes {#positions}
 
-**2025–2027 — Teaching and Research Fellow (ATER)** \
+**2025–2027 — Enseignant-chercheur (ATER)** \
 IUT de Villetaneuse, Université Sorbonne Paris Nord
 
-**2024–2025 — Adjunct Lecturer (Fixed-term)** \
+**2024–2025 — Vacataire (CDD)** \
 IUT de Villetaneuse, Université Sorbonne Paris Nord
 
-**2024 – present — Project Manager** \
+**2024 – présent — Responsable de projet** \
 Centre d'Études et de Recherche sur les Analyses et Politiques Économiques (CERAPE)
 
-**2024 – present — Associate Researcher** \
+**2024 – présent — Chercheur associé** \
 Society for Inclusive and Collaborative Entrepreneurship (S4ICE)
 
-**2022 – present — Associate Researcher · Editorial Board Member** \
-CEREG, University of Yaoundé II
+**2022 – présent — Chercheur associé · Membre du comité de rédaction** \
+CEREG, Université de Yaoundé II
 
 ---
 
-## Awards & qualifications {#awards}
+## Distinctions & qualifications {#distinctions}
 
-- **Qualification as Associate Professor (Maître de Conférences), CNU Section 5 — Economics** (2026)
-- **Shortlisted and interviewed for 3 Associate Professor (Maître de Conférences) positions**, CNU Section 05 (Economics), 2025–2026 recruitment campaign
-- **PhD with Highest Honours** (Mention Très Honorable, 2024)
-- **Erasmus Mundus Scholarship Laureate** (2018)
+- **Qualification CNU Section 5 — Sciences économiques** (2026)
+- **Auditionné pour 3 postes de Maître de conférences**, section 05 du CNU (Sciences économiques), campagne de recrutement 2025–2026
+- **Mention Très Honorable au Doctorat** (2024)
+- **Lauréat de la Bourse Erasmus Mundus** (2018)
 
 ---
 
-## Research output in figures {#figures}
+## Production scientifique en chiffres {#chiffres}
 
-| Type | Total | Detail |
+| Type | Total | Détail |
 |------|------:|--------|
-| Peer-reviewed journal articles | 18 | incl. 8 CNU B · 6 CNU C |
-| Working papers | 7 | 1 published |
-| Book chapter | 1 | Éditions Cheikh Anta Diop (2024) |
-| Research reports | 6 | PNDP, OECD-AU, CSR |
-| International conference presentations | 6 | France, Cameroon, Morocco |
-| Seminars, workshops, study days | 9 | — |
+| Articles dans revues à comité de lecture | 18 | dont 8 CNU B · 6 CNU C |
+| Working papers | 7 | dont 1 publié |
+| Chapitre d'ouvrage | 1 | Éditions Cheikh Anta Diop (2024) |
+| Rapports de recherche | 6 | PNDP, OCDE-UA, RSE |
+| Communications colloques internationaux | 6 | France, Cameroun, Maroc |
+| Séminaires, journées d'étude, workshops | 9 | — |
 
-**Reach**: 8,000+ reads and 100+ citations on ResearchGate.
+**Rayonnement** : 8 000+ lectures et 100+ citations recensées sur ResearchGate.
 
-→ Full list on the [Research](research.qmd) page.
+→ Liste complète sur la page [Recherche](research.qmd).
 
 ---
 
-## Institutional affiliations {#affiliations}
+## Affiliations institutionnelles {#affiliations}
 
 **France**
 
 - **CEPN** — Centre d'Économie de Paris Nord, UR 7234
-- **AEI** — Academy of Entrepreneurship and Innovation
-- **AFEDEV** — French Association of Development Economists
+- **AEI** — Académie de l'Entrepreneuriat et de l'Innovation
+- **AFEDEV** — Association Française des Économistes du Développement
 - **S4ICE** — Society for Inclusive and Collaborative Entrepreneurship
 
-**Cameroon**
+**Cameroun**
 
-- **CEREG** — University of Yaoundé II
-- **LAREFA** — University of Dschang
-- **CERAPE** — Centre for Studies and Research
-- **ACEDA** — Association of Researchers in Applied Development Economics
-- **AEGC** — Association of Economists and Managers of Cameroon
+- **CEREG** — Université de Yaoundé II
+- **LAREFA** — Université de Dschang
+- **CERAPE** — Centre d'Études et de Recherche
+- **ACEDA** — Association des chercheurs en économie du développement appliquée
+- **AEGC** — Association des Économistes et Gestionnaires du Cameroun
 
 ---
 
-## Skills {#skills}
+## Compétences {#competences}
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
-**Analysis methods & software** \
+**Méthodes & logiciels d'analyse** \
 R · Stata · Python · SPSS · NVivo · SQL · Excel
 
-**Primary data collection** \
-ODK · CSPro · Google Forms · questionnaire and interview guide design · focus group facilitation
+**Collecte de données primaires** \
+ODK · CSPro · Google Forms · conception de questionnaires et guides d'entretien · animation de focus groups
 
-**Writing & presentation** \
-LaTeX · Beamer · MS Office Suite · Moodle · Quarto · HTML
+**Rédaction & présentation** \
+LaTeX · Beamer · Pack MS Office · Moodle · Quarto · HTML
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-**Project management** \
-MS Project · GanttProject · strategic planning · monitoring and evaluation · fundraising
+**Gestion de projets** \
+MS Project · GanttProject · planification stratégique · suivi-évaluation · mobilisation de fonds
 
-**Consulting & expertise** \
-Sustainable development strategies · corporate social responsibility (CSR)
+**Conseil & expertise** \
+Stratégies de développement durable · responsabilité sociétale des entreprises (RSE)
 
-**Languages** \
-French (native) · English (upper intermediate)
+**Langues** \
+Français (langue maternelle) · Anglais (niveau intermédiaire avancé)
 :::
 
 :::
@@ -130,8 +129,8 @@ French (native) · English (upper intermediate)
 
 ## Contact {#contact}
 
-**Institutional email** — [g.eloundou@univ-paris13.fr](mailto:g.eloundou@univ-paris13.fr)
+**Email institutionnel** — [g.eloundou@univ-paris13.fr](mailto:g.eloundou@univ-paris13.fr)
 
-**Phone** — +33 (0)7 65 28 74 43
+**Téléphone** — +33 (0)7 65 28 74 43
 
-**Office address** — IUT de Villetaneuse, Université Sorbonne Paris Nord, 99 avenue Jean-Baptiste Clément, 93430 Villetaneuse, France.
+**Adresse professionnelle** — IUT de Villetaneuse, Université Sorbonne Paris Nord, 99 avenue Jean-Baptiste Clément, 93430 Villetaneuse, France.

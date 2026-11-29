@@ -1,14 +1,14 @@
 ---
 title: "Georges Eloundou"
-subtitle: "Applied Economist · Qualified Associate Professor, CNU Section 5 (2026)"
-pagetitle: "Georges Eloundou — Applied Economist"
-description-meta: "Personal website of Georges Eloundou, applied economist, Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord), researcher at CEPN. Research on development economics, entrepreneurship and information technologies."
+subtitle: "Development Economics · International Management · Sorbonne Paris Nord"
+pagetitle: "Georges Eloundou — Development Economics and International Management"
+description-meta: "Personal website of Georges Eloundou, development economist and international management researcher, Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord), researcher at CEPN. Development economics, international management, entrepreneurship, informality, energy and digital technologies in Africa."
 lang: en
 about:
-  template: trestles
+  template: jolla
   image: ../assets/profile.jpg
-  image-shape: rounded
-  image-width: 18em
+  image-shape: round
+  image-width: 11em
   links:
     - icon: envelope
       text: Email
@@ -27,71 +27,60 @@ about:
       href: https://www.researchgate.net/profile/Georges-Ngnouwal-Eloundou
     - icon: file-earmark-pdf
       text: CV (PDF)
-      href: assets/cv-eloundou-en.pdf
+      href: ../assets/cv-eloundou-en.pdf
 ---
 
 ::: {.lead}
-Teaching and Research Fellow (ATER) at the **IUT de Villetaneuse**, Université Sorbonne Paris Nord. Researcher at **CEPN** (UR 7234) and **CEREG** (Université de Yaoundé II). My research investigates **development economics**, **entrepreneurship**, and the interplay between information technologies, energy, finance, and well-being in emerging economies.
+Hello, I'm Georges. A development economist and international management researcher, I study how African economies transform, and how their entrepreneurs act, often at the margin of the rules.
 :::
 
-I use **mixed methods** — econometrics on macroeconomic panels, field surveys, and qualitative analysis — to inform inclusive and sustainable public policy. My main empirical settings are Sub-Saharan Africa and, more broadly, emerging economies.
+Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord), researcher at CEPN and CEREG. PhD in Economics, completing a doctorate in Management. Two theses: I clearly enjoy defences.
 
-## Research at a glance
+::: {.savoirs-list}
+[Know-how]{.sv-label} [Econometrics (panel, ARDL, VAR, VECM), field surveys, teaching management and entrepreneurship.]{.sv-text}
 
-::: {.grid .stats-grid}
+[Character]{.sv-label} [Rigour, curiosity, listening. I say what the data show, and what they do not.]{.sv-text}
 
-::: {.g-col-6 .g-col-md-3 .stat-card}
-[**18**]{.stat-num}
-[Peer-reviewed articles]{.stat-label}
-[8 CNU B · 6 CNU C · 3 ABS]{.stat-sub}
+[Social skills]{.sv-label} [Between Cameroon and France, bilingual, a team player, and in good humour even when a regression refuses to converge.]{.sv-text}
 :::
 
-::: {.g-col-6 .g-col-md-3 .stat-card}
-[**6**]{.stat-num}
-[Expert reports]{.stat-label}
-[OECD-AU · UNDP · PNDP]{.stat-sub}
-:::
+::: {#home-side .home-more}
 
-::: {.g-col-6 .g-col-md-3 .stat-card}
-[**100+**]{.stat-num}
-[Citations]{.stat-label}
-[8,000+ reads on ResearchGate]{.stat-sub}
-:::
+<details>
+<summary>News</summary>
 
-::: {.g-col-6 .g-col-md-3 .stat-card}
-[**400+**]{.stat-num}
-[Teaching hours]{.stat-label}
-[Licence · BUT · Bachelor]{.stat-sub}
-:::
+**October 2026**: member of the organising committee of the AEGC Scientific Colloquium and the Cameroon Economics and Management Prize Award (CEMPRA), Yaoundé.
 
-:::
+**October 2026**: Secondary Proposer of the COST Action proposal *WISE: Wider Impact through Scalable Entrepreneurship in Higher Education* (submitted).
 
-## Research themes
+**2026**: member of the organising committee of the ICDE 2027 conference, Rennes.
 
-- **Information technologies & social media** — ICT diffusion, growth, well-being, remittances, political empowerment.
-- **Energy, poverty & well-being** — energy poverty, electricity access, conflicts, entrepreneurship.
-- **Entrepreneurship & the informal economy** — entrepreneurial resilience, informality, institutional stability.
-- **Women's empowerment & public policy** — FDI, environmental policy, political participation.
-- **Growth, FDI & structural policies** — infrastructure, fiscal decentralisation, nation branding, industrialisation.
+**2026**: paper presented at the ICDE conference, Université Rouen Normandie.
 
-[See all publications →](research.qmd){.btn-link-primary}
+**June 2026**: paper accepted at the 8th ENIG Conference (EDC Paris Business School).
 
-## Affiliations
+**June 2026**: co-author of a report for the Republic of Cameroon on the socio-economic impacts of climate change in the Nyong peripheral region.
 
-**France** — [CEPN](https://cepn.univ-paris13.fr/) (Sorbonne Paris Nord, UR 7234) · AEI (Academy of Entrepreneurship and Innovation) · AFEDEV (French Association of Development Economists) ·[S4ICE](https://s4ice.org/our-team/)
+**May 2026**: qualification as Associate Professor (Maître de Conférences), CNU Section 5 (Economics).
 
-**Cameroon** — CEREG (University of Yaoundé II) · LAREFA (University of Dschang) · CERAPE · ACEDA
+**2026**: co-organiser of the session *"Informal, inclusive and sustainable entrepreneurship"* at the 18th CIFEPME (Brussels).
 
-## News
+</details>
 
-::: {.news-list}
+<details>
+<summary>Affiliations</summary>
 
-**June 2026** — Paper accepted at the 8th ENIG Conference (EDC Paris Business School).
+**France**: [CEPN](https://cepn.univ-paris13.fr/) (Sorbonne Paris Nord, UR 7234) · AEI (Academy of Entrepreneurship and Innovation) · AFEDEV (French Association of Development Economists) · [S4ICE](https://s4ice.org/our-team/)
 
-**June 2026** — Co-author of a report for the Republic of Cameroon on the socio-economic impacts of climate change in the Nyong peripheral region.
+**Cameroon**: CEREG (University of Yaoundé II) · LAREFA (University of Dschang) · CERAPE · ACEDA · AEGC
 
-**May 2026** — Qualification as Associate Professor (Maître de Conférences), CNU Section 5 (Economics).
+</details>
 
-**2026** — Co-organiser of the session *"Informal, inclusive and sustainable entrepreneurship"* at the 18th CIFEPME (Brussels).
+<details>
+<summary>In numbers</summary>
+
+18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 6 expert reports (OECD-AU, UNDP, PNDP) · 100+ citations and 8,000+ reads on ResearchGate · 400+ teaching hours.
+
+</details>
 
 :::
