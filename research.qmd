@@ -28,19 +28,19 @@ Diffusion des TIC, médias sociaux, et leurs effets sur la croissance, le bien-�
 ::: {.publication}
 **Does social media foster informality in developing countries?** \
 *European Review of Service Economics and Management*, 2025. \
-[CNU C · CNRS 4]{.tags} · [[DOI](https://doi.org/10.48611/isbn.978-2-406-18573-4.p.0071)]{.links}
+[CNU C · CNRS 4]{.tags} · [[doi:10.48611/isbn.978-2-406-18573-4.p.0071](https://doi.org/10.48611/isbn.978-2-406-18573-4.p.0071)]{.links}
 :::
 
 ::: {.publication}
 **Does social media contribute to economic growth?** \
 *Journal of the Knowledge Economy*, 1–41, 2024. \
-[CNU C · CNRS 4 · ABS 1]{.tags} · [[DOI](https://doi.org/10.1007/s13132-023-01419-1)]{.links}
+[CNU C · CNRS 4 · ABS 1]{.tags} · [[doi:10.1007/s13132-023-01419-1](https://doi.org/10.1007/s13132-023-01419-1)]{.links}
 :::
 
 ::: {.publication}
 **Alcohol consumption in developing countries: does information and communication technology (ICT) diffusion matter?** \
 *Journal of International Development*, 2024. \
-[CNU B · CNRS 3 · ABS 2]{.tags} · [[DOI](https://doi.org/10.1002/jid.3858)]{.links}
+[CNU B · CNRS 3 · ABS 2]{.tags} · [[doi:10.1002/jid.3858](https://doi.org/10.1002/jid.3858)]{.links}
 :::
 
 ::: {.publication}
@@ -52,13 +52,13 @@ Diffusion des TIC, médias sociaux, et leurs effets sur la croissance, le bien-�
 ::: {.publication}
 **Does social media drive remittances in Africa?** \
 *African Development Review*, 2023. \
-[CNU C · CNRS 4]{.tags} · [[DOI](https://doi.org/10.1111/1467-8268.12717)]{.links}
+[CNU C · CNRS 4]{.tags} · [[doi:10.1111/1467-8268.12717](https://doi.org/10.1111/1467-8268.12717)]{.links}
 :::
 
 ::: {.publication}
 **Does social media improve women's political empowerment in Africa?** \
 *Telecommunications Policy*, 47(9), 102624, 2023. \
-[CNU C · CNRS 4 · ABS 1]{.tags} · [[DOI](https://doi.org/10.1016/j.telpol.2023.102624)]{.links}
+[CNU C · CNRS 4 · ABS 1]{.tags} · [[doi:10.1016/j.telpol.2023.102624](https://doi.org/10.1016/j.telpol.2023.102624)]{.links}
 :::
 
 ---
@@ -70,13 +70,13 @@ Précarité énergétique, accès à l'électricité, conflits internes, et leur
 ::: {.publication}
 **Energy poverty and entrepreneurship: evidence from Sub-Saharan Africa** \
 *The Bottom Line*, 2025. \
-[[DOI](https://doi.org/10.1108/BL-09-2024-0169)]{.links}
+[[doi:10.1108/BL-09-2024-0169](https://doi.org/10.1108/BL-09-2024-0169)]{.links}
 :::
 
 ::: {.publication}
 **Black shadow: effect of energy poverty on informal economy in developing countries** \
 *The Journal of Energy and Development*, 49(1), 2024. \
-[CNU B · CNRS 3]{.tags} · [[DOI](https://doi.org/10.56476/jed.v49i1.21)]{.links}
+[CNU B · CNRS 3]{.tags} · [[doi:10.56476/jed.v49i1.21](https://doi.org/10.56476/jed.v49i1.21)]{.links}
 :::
 
 ::: {.publication}
@@ -88,7 +88,7 @@ Précarité énergétique, accès à l'électricité, conflits internes, et leur
 ::: {.publication}
 **Impact of access to electricity on internal conflicts in Africa: does income inequality matter?** \
 *African Development Review*, 34(3), 395–409, 2022. \
-[CNU C · CNRS 4]{.tags} · [[DOI](https://doi.org/10.1111/1467-8268.12664)]{.links}
+[CNU C · CNRS 4]{.tags} · [[doi:10.1111/1467-8268.12664](https://doi.org/10.1111/1467-8268.12664)]{.links}
 :::
 
 ---
@@ -100,7 +100,7 @@ Résilience entrepreneuriale, déterminants de l'informalité, dynamiques instit
 ::: {.publication}
 **Linking country stability and informality: empirical evidence from developing countries** \
 *Oxford Development Studies*, 2026. \
-[CNU B · CNRS 3 · ABS 2]{.tags} · [[DOI](https://doi.org/10.1080/13600818.2026.2654469)]{.links}
+[CNU B · CNRS 3 · ABS 2]{.tags} · [[doi:10.1080/13600818.2026.2654469](https://doi.org/10.1080/13600818.2026.2654469)]{.links}
 :::
 
 ---
@@ -112,7 +112,7 @@ Investissements directs étrangers, politiques environnementales et participatio
 ::: {.publication}
 **The intensive role of FDI on women's empowerment in developing countries** \
 *International Journal of Finance & Economics*, 2025. \
-[CNU B · CNRS 3 · ABS 3]{.tags} · [[DOI](https://doi.org/10.1002/ijfe.70097)]{.links}
+[CNU B · CNRS 3 · ABS 3]{.tags} · [[doi:10.1002/ijfe.70097](https://doi.org/10.1002/ijfe.70097)]{.links}
 :::
 
 ::: {.publication}
@@ -128,9 +128,9 @@ Investissements directs étrangers, politiques environnementales et participatio
 Infrastructures, décentralisation, image-nation, IDE en temps de crise, industrialisation.
 
 ::: {.publication}
-**Rethinking intellectual property for sustainability in OAPI member states: linear and nonlinear relationships** \
+**Rethinking intellectual property for sustainability in OAPI member states: exploring linear and nonlinear relationships** \
 *Review of Development Economics*, 2026. \
-[ABS 2]{.tags}
+[ABS 2]{.tags} · [[doi:10.1111/rode.70207](https://doi.org/10.1111/rode.70207)]{.links}
 :::
 
 ::: {.publication}
@@ -142,19 +142,19 @@ Infrastructures, décentralisation, image-nation, IDE en temps de crise, industr
 ::: {.publication}
 **Impact of nation branding on economic growth in Sub-Saharan Africa** \
 *The Bottom Line*, 2025. \
-[[DOI](https://doi.org/10.1108/BL-07-2024-0088)]{.links}
+[[doi:10.1108/BL-07-2024-0088](https://doi.org/10.1108/BL-07-2024-0088)]{.links}
 :::
 
 ::: {.publication}
 **On the path to accelerating industrialization in Africa: the role of fiscal decentralization** \
 *Journal of the Knowledge Economy*, 2025. \
-[CNU C · CNRS 4 · ABS 1]{.tags} · [[DOI](https://doi.org/10.1007/s13132-025-02602-2)]{.links}
+[CNU C · CNRS 4 · ABS 1]{.tags} · [[doi:10.1007/s13132-025-02602-2](https://doi.org/10.1007/s13132-025-02602-2)]{.links}
 :::
 
 ::: {.publication}
 **Foreign direct investment resilience during times of crisis: a comparative analysis between selected Eastern European and African countries** \
 *Međunarodna politika (International Politics)*, 74(1189), 2023. \
-[[DOI](https://doi.org/10.18485/iipe_mp.2023.74.1189.4)]{.links}
+[[doi:10.18485/iipe_mp.2023.74.1189.4](https://doi.org/10.18485/iipe_mp.2023.74.1189.4)]{.links}
 :::
 
 ---
@@ -197,7 +197,7 @@ SSRN Working Paper, 2022. [[SSRN](https://ssrn.com/abstract=4397985)]{.links}
 :::
 
 ::: {.publication}
-**Compétences sur l'exploitation minière en Afrique centrale** — Chapitre 3 du rapport *Dynamiques du développement durable en Afrique 2024 : compétences, emplois et productivité*. OCDE & Commission de l'Union Africaine, 2024. *Coordination : B. E. Ongo Nkoa.*
+**Compétences sur l'exploitation minière en Afrique centrale** — Chapitre 3 du rapport *Dynamiques du développement durable en Afrique 2024 : compétences, emplois et productivité*. OCDE & Commission de l'Union Africaine, 2024. *Coordination : B. E. Ongo Nkoa.* [[doi:10.1787/df06c7a4-en](https://doi.org/10.1787/df06c7a4-en)]{.links}
 :::
 
 ::: {.publication}

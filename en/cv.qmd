@@ -37,7 +37,7 @@ University of Yaoundé II
 ## Current & recent positions {#positions}
 
 **2025–2027 — Teaching and Research Fellow (ATER)** \
-IUT de Villetaneuse, Université Sorbonne Paris Nord
+IUT de Villetaneuse, Université Sorbonne Paris Nord — Business Administration (GEA) and Computer Science departments; timetable management for the GEA department (2026–2027)
 
 **2024–2025 — Adjunct Lecturer (Fixed-term)** \
 IUT de Villetaneuse, Université Sorbonne Paris Nord
@@ -76,6 +76,16 @@ CEREG, University of Yaoundé II
 **Reach**: 8,000+ reads and 100+ citations on ResearchGate.
 
 → Full list on the [Research](research.qmd) page.
+
+---
+
+## Scientific engagement {#engagement}
+
+- Member of the organising committee of the **ICDE 2027** conference (International Conference on Development Economics), Rennes.
+- Co-organiser of the session "Informal, inclusive and sustainable entrepreneurship", **18th CIFEPME**, Brussels (2026).
+- Organising and scientific committees of the **AEGC** (colloquium, CEMPRA, Working Paper series), Yaoundé (2026).
+- Secondary Proposer of the **COST WISE** Action proposal (submitted 2026).
+- Referee for 12 journals; editorial board member of CEREG.
 
 ---
 
@@ -125,6 +135,16 @@ French (native) · English (upper intermediate)
 :::
 
 :::
+
+---
+
+## Interests {#interests}
+
+- **Travel and cultural discovery**: meeting other ways of living, working and doing business.
+- **Stimulating discussions and group activities**: debating, learning from others, doing things together.
+- **Cooking**: experimenting, sharing, hosting.
+- **AI-friendly**: I use artificial intelligence daily in research, teaching and coding, with a critical eye on its limits.
+- **Apps published on GitHub**: [github.com/Geld237](https://github.com/Geld237).
 
 ---
 

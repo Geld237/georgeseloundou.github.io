@@ -1,6 +1,6 @@
 ---
 title: "Enseignement"
-subtitle: "400+ heures équivalent TD depuis 2021"
+subtitle: "Près de 580 heures de cours depuis 2021, en France et au Cameroun"
 pagetitle: "Enseignement — Georges Ngnouwal Eloundou"
 toc: true
 toc-location: right
@@ -10,28 +10,55 @@ toc-title: "Sur cette page"
 ## Approche pédagogique
 
 ::: {.lead}
-Plus de **400 heures équivalent TD** dispensées depuis 2021, sur des publics variés (Licence, BUT, Bachelor finance) en France et au Cameroun.
+Près de **580 heures de cours** depuis 2021 (hors TD de monitorat 2018–2023), de la Licence au Master, en France et au Cameroun.
 :::
 
-Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entrepreneuriaux et le tutorat de soutenances SAE. Cours actuels alignés sur les codes des business schools : **entrepreneuriat, management, accompagnement du changement, business plan, finance de marché**.
+Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entrepreneuriaux et le tutorat de soutenances SAE. Enseignements en **entrepreneuriat, management, accompagnement du changement, business plan, économie durable, contrôle de gestion et finance de marché**.
+
+| Établissement | Période | Heures |
+|---------------|---------|-------:|
+| IUT de Villetaneuse (Sorbonne Paris Nord) | 2024–2027 | 414 |
+| Paris School of Business | 2026–2027 | 75 |
+| Yaoundé School of Economics and Management | 2022–2024 | 60 |
+| Institut Universitaire des Sciences et Techniques de Yaoundé | 2022–2023 | 30 |
+| **Total** | | **579** |
+
+*L'année 2026–2027 est en cours. Les TD de monitorat (Dschang et Yaoundé II, 2018–2023) ne sont pas comptés.*
 
 ---
 
 ## IUT de Villetaneuse — Sorbonne Paris Nord {#iut}
 
-*Département Management — ATER (2025–2027), Vacataire (2024–2025)*
+*ATER dans les départements GEA et Informatique (2025–2027) · Vacataire (2024–2025)*
 
 | Année | Niveau | Cours | Vol. (h) | Effectif |
 |-------|--------|-------|---------:|---------:|
+| 2026–27 | BUT3 | Économie durable (2 groupes) | 30 | 60 |
+| 2026–27 | BUT3 GEII | Entrepreneuriat (4 groupes) | 60 | 103 |
+| 2026–27 | BUT3 GEMA | Accompagnement du changement | 20 | 38 |
+| 2026–27 | BUT3 GEMA | Management des activités / relations commerciales | 50 | 38 |
+| 2026–27 | BUT3 GMIE | Management | 12 | 15 |
+| 2026–27 | BUT3 GEMA | Projet personnel et professionnel | 2 | 23 |
+| 2026–27 | BUT2 GEMA (app.) | Outils et pilotage : business plan | 14 | 10 |
+| 2026–27 | BUT1 GEII | Gestion de projet | 25 | 28 |
+| 2026–27 | BUT1 GEMA | Jury de soutenance SAE | 4 | — |
 | 2025–26 | BUT3 GEII | Entrepreneuriat (4 groupes) | 60 | 103 |
 | 2025–26 | BUT3 GEMA | Accompagnement du changement | 20 | 38 |
 | 2025–26 | BUT3 GEMA | Management des activités / relations commerciales | 50 | 38 |
 | 2025–26 | BUT3 GMIE | Management | 12 | 15 |
 | 2025–26 | BUT3 GEMA | Projet personnel et professionnel | 2 | 23 |
-| 2025–26 | BUT2 GEMA | Outils et pilotage : Business Plan | 14 | 10 |
+| 2025–26 | BUT2 GEMA (app.) | Outils et pilotage : business plan | 14 | 10 |
 | 2025–26 | BUT1 GEII | Gestion de projet | 25 | 28 |
 | 2025–26 | BUT1 GEMA | Jury de soutenance SAE | 4 | — |
 | 2024–25 | BUT3 GEMA | Accompagnement du changement | 10 | 12 |
+
+---
+
+## Paris School of Business {#psb}
+
+| Année | Niveau | Cours | Vol. (h) | Effectif |
+|-------|--------|-------|---------:|---------:|
+| 2026–27 | Master 2 Management et contrôle de gestion | Contrôle de gestion (3 groupes) | 75 | 135 |
 
 ---
 
@@ -60,7 +87,8 @@ Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entre
 
 ---
 
-## Encadrement & jurys
+## Responsabilités pédagogiques & encadrement {#responsabilites}
 
-- Tutorat de projets entrepreneuriaux et accompagnement de soutenances SAE (BUT3, IUT Villetaneuse).
+- **Gestion des emplois du temps (EDT) du département GEA**, IUT de Villetaneuse, 2026–2027.
+- Tutorat de projets entrepreneuriaux et accompagnement de soutenances SAE (BUT3, IUT de Villetaneuse).
 - Jurys de soutenance SAE (BUT1).

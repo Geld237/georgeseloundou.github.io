@@ -50,6 +50,16 @@ CEPN UR 7234, Sorbonne Paris Nord · 3–4 September 2026
 ## Scientific organisation {#organisation}
 
 ::: {.callout-note appearance="simple" icon=false}
+**ICDE 2027 — Rennes** \
+Member of the organising committee of the International Conference on Development Economics.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+**AEGC — Yaoundé, 2026** \
+Member of the organising committee of the Scientific Colloquium and the Cameroon Economics and Management Prize Award (CEMPRA); organising and scientific committees of the AEGC Working Paper series.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
 **18th CIFEPME — Brussels, 2026** \
 Co-organiser of the thematic session *"Informal, inclusive and sustainable entrepreneurship: toward a reconfiguration of practices and theories of Entre-Prendre"*.
 :::

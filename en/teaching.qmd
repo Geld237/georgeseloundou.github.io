@@ -1,6 +1,6 @@
 ---
 title: "Teaching"
-subtitle: "400+ hours of teaching (TD equivalent) since 2021"
+subtitle: "Close to 580 teaching hours since 2021, in France and Cameroon"
 pagetitle: "Teaching — Georges Ngnouwal Eloundou"
 lang: en
 toc: true
@@ -11,28 +11,55 @@ toc-title: "On this page"
 ## Teaching philosophy
 
 ::: {.lead}
-More than **400 hours of teaching (TD equivalent)** since 2021, delivered to a variety of audiences (Licence, BUT, Bachelor in finance) in France and Cameroon.
+Close to **580 teaching hours** since 2021 (excluding tutorials as a teaching assistant, 2018–2023), from undergraduate to Master's level, in France and Cameroon.
 :::
 
-Active pedagogy based on case studies, mentoring of entrepreneurial projects and supervision of SAE final-year defences. Current courses are aligned with business school standards: **entrepreneurship, management, change management, business plan, financial markets**.
+Active pedagogy based on case studies, mentoring of entrepreneurial projects and supervision of SAE defences. Courses in **entrepreneurship, management, change management, business planning, sustainable economics, management control and financial markets**.
+
+| Institution | Period | Hours |
+|-------------|--------|------:|
+| IUT de Villetaneuse (Sorbonne Paris Nord) | 2024–2027 | 414 |
+| Paris School of Business | 2026–2027 | 75 |
+| Yaoundé School of Economics and Management | 2022–2024 | 60 |
+| University Institute of Sciences and Techniques of Yaoundé | 2022–2023 | 30 |
+| **Total** | | **579** |
+
+*The 2026–2027 year is in progress. Teaching-assistant tutorials (Dschang and Yaoundé II, 2018–2023) are not counted.*
 
 ---
 
 ## IUT de Villetaneuse — Sorbonne Paris Nord {#iut}
 
-*Management Department — ATER (2025–2027), Adjunct (2024–2025)*
+*ATER in the Business Administration (GEA) and Computer Science departments (2025–2027) · Adjunct lecturer (2024–2025)*
 
 | Year | Level | Course | Hours | Class size |
 |------|-------|--------|------:|-----------:|
+| 2026–27 | BUT3 | Sustainable economics (2 groups) | 30 | 60 |
+| 2026–27 | BUT3 GEII | Entrepreneurship (4 groups) | 60 | 103 |
+| 2026–27 | BUT3 GEMA | Change management | 20 | 38 |
+| 2026–27 | BUT3 GEMA | Business activities and commercial relations management | 50 | 38 |
+| 2026–27 | BUT3 GMIE | Management | 12 | 15 |
+| 2026–27 | BUT3 GEMA | Personal and professional project | 2 | 23 |
+| 2026–27 | BUT2 GEMA (work-study) | Business planning tools | 14 | 10 |
+| 2026–27 | BUT1 GEII | Project management | 25 | 28 |
+| 2026–27 | BUT1 GEMA | SAE defence jury | 4 | — |
 | 2025–26 | BUT3 GEII | Entrepreneurship (4 groups) | 60 | 103 |
 | 2025–26 | BUT3 GEMA | Change management | 20 | 38 |
 | 2025–26 | BUT3 GEMA | Business activities and commercial relations management | 50 | 38 |
 | 2025–26 | BUT3 GMIE | Management | 12 | 15 |
 | 2025–26 | BUT3 GEMA | Personal and professional project | 2 | 23 |
-| 2025–26 | BUT2 GEMA | Tools and steering: Business Plan | 14 | 10 |
+| 2025–26 | BUT2 GEMA (work-study) | Business planning tools | 14 | 10 |
 | 2025–26 | BUT1 GEII | Project management | 25 | 28 |
 | 2025–26 | BUT1 GEMA | SAE defence jury | 4 | — |
 | 2024–25 | BUT3 GEMA | Change management | 10 | 12 |
+
+---
+
+## Paris School of Business {#psb}
+
+| Year | Level | Course | Hours | Class size |
+|------|-------|--------|------:|-----------:|
+| 2026–27 | Master 2 Management and Management Control | Management control (3 groups) | 75 | 135 |
 
 ---
 
@@ -47,7 +74,7 @@ Active pedagogy based on case studies, mentoring of entrepreneurial projects and
 
 ---
 
-## Institut Universitaire des Sciences et Techniques de Yaoundé {#iusty}
+## University Institute of Sciences and Techniques of Yaoundé {#iusty}
 
 | Year | Level | Course | Hours | Class size |
 |------|-------|--------|------:|-----------:|
@@ -61,7 +88,8 @@ Active pedagogy based on case studies, mentoring of entrepreneurial projects and
 
 ---
 
-## Supervision & juries
+## Teaching responsibilities & supervision {#responsibilities}
 
-- Mentoring of entrepreneurial projects and supervision of SAE final-year defences (BUT3, IUT Villetaneuse).
+- **Timetable management (EDT) for the Business Administration (GEA) department**, IUT de Villetaneuse, 2026–2027.
+- Mentoring of entrepreneurial projects and supervision of SAE defences (BUT3, IUT de Villetaneuse).
 - SAE defence jury member (BUT1).

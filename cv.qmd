@@ -36,7 +36,7 @@ Université de Yaoundé II
 ## Positions actuelles & récentes {#positions}
 
 **2025–2027 — Enseignant-chercheur (ATER)** \
-IUT de Villetaneuse, Université Sorbonne Paris Nord
+IUT de Villetaneuse, Université Sorbonne Paris Nord — départements GEA et Informatique ; gestion des emplois du temps du département GEA (2026–2027)
 
 **2024–2025 — Vacataire (CDD)** \
 IUT de Villetaneuse, Université Sorbonne Paris Nord
@@ -75,6 +75,16 @@ CEREG, Université de Yaoundé II
 **Rayonnement** : 8 000+ lectures et 100+ citations recensées sur ResearchGate.
 
 → Liste complète sur la page [Recherche](research.qmd).
+
+---
+
+## Engagement scientifique {#engagement}
+
+- Membre du comité d'organisation de la conférence **ICDE 2027** (International Conference on Development Economics), Rennes.
+- Co-organisateur de la session « Entrepreneuriat informel, inclusif et durable », **18ᵉ CIFEPME**, Bruxelles (2026).
+- Comités d'organisation et scientifique de l'**AEGC** (colloque, CEMPRA, série Working Paper), Yaoundé (2026).
+- Co-proposant de la proposition d'Action **COST WISE** (soumise en 2026).
+- Relecteur pour 12 revues ; membre du comité de rédaction du CEREG.
 
 ---
 
@@ -124,6 +134,16 @@ Français (langue maternelle) · Anglais (niveau intermédiaire avancé)
 :::
 
 :::
+
+---
+
+## Centres d'intérêt {#interets}
+
+- **Voyages et découverte culturelle** : aller à la rencontre d'autres façons de vivre, de travailler et d'entreprendre.
+- **Discussions stimulantes et activités de groupe** : débattre, apprendre des autres, faire ensemble.
+- **Cuisine** : expérimenter, partager, recevoir.
+- **IA friendly** : j'utilise l'intelligence artificielle au quotidien, pour la recherche, l'enseignement et la programmation, en gardant un œil critique sur ses limites.
+- **Applications publiées sur GitHub** : [github.com/Geld237](https://github.com/Geld237).
 
 ---
 
