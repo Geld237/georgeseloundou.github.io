@@ -10,7 +10,7 @@ toc-title: "Sur cette page"
 ## Résumé
 
 ::: {.lead}
-18 articles dans des revues à comité de lecture (dont 8 CNU B et 6 CNU C) · 7 working papers · 1 chapitre d'ouvrage · 6 rapports d'expertise · 6 communications en colloques internationaux.
+18 articles dans des revues à comité de lecture (dont 8 CNU B et 6 CNU C) · 5 articles en cours d'évaluation · 1 working paper publié · 1 chapitre d'ouvrage · 5 rapports d'expertise · 7 communications en colloques internationaux.
 :::
 
 Les publications ci-dessous sont organisées **par axe thématique** plutôt que par ordre chronologique. Pour la liste chronologique complète, voir le [CV](cv.qmd).
@@ -165,7 +165,7 @@ Infrastructures, décentralisation, image-nation, IDE en temps de crise, industr
 - **What makes women entrepreneurs in the informal sector resilient?** — *International Journal of Entrepreneurial Behaviour and Research* [ABS 3]{.tags}
 - **Institution, natural resources and inequality** — *Resources Policy* [ABS 2]{.tags}
 - **Do social media improve entrepreneurship in developing economies?** — *The Journal of Entrepreneurship* [ABS 1]{.tags}
-- **Effect of entrepreneurship on irregular migration: does regulation matter?**
+- **Entry regulation, entrepreneurship and irregular emigration: evidence from 132 origin countries**
 - **Influence of entrepreneurial perceptions on entrepreneurial activity**
 :::
 

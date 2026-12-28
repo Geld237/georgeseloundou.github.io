@@ -15,6 +15,7 @@ toc-title: "Sections"
 ## Formation {#formation}
 
 **2026 — Doctorat en Sciences de gestion (management international)** \
+Soutenu le 3 décembre 2026 \
 *Entreprendre à la marge du cadre réglementaire : institutions, valorisations et émigration* \
 Université Sorbonne Paris Nord, CEPN (UR 7234), équipe ERASME
 
@@ -45,7 +46,7 @@ IUT de Villetaneuse, Université Sorbonne Paris Nord
 Centre d'Études et de Recherche sur les Analyses et Politiques Économiques (CERAPE)
 
 **2024 – présent — Chercheur associé** \
-Society for Inclusive and Collaborative Entrepreneurship (S4ICE)
+Society for Inclusive and Collaborative Entrepreneurship (S4ICE) — coordonnateur adjoint du volet entrepreneuriat culturel en 2022
 
 **2022 – présent — Chercheur associé · Membre du comité de rédaction** \
 CEREG, Université de Yaoundé II
@@ -66,10 +67,11 @@ CEREG, Université de Yaoundé II
 | Type | Total | Détail |
 |------|------:|--------|
 | Articles dans revues à comité de lecture | 18 | dont 8 CNU B · 6 CNU C |
-| Working papers | 7 | dont 1 publié |
+| Articles en cours d'évaluation | 5 | dont le job market paper |
+| Working paper publié | 1 | SSRN (2022) |
 | Chapitre d'ouvrage | 1 | Éditions Cheikh Anta Diop (2024) |
-| Rapports de recherche | 6 | PNDP, OCDE-UA, RSE |
-| Communications colloques internationaux | 6 | France, Cameroun, Maroc |
+| Rapports d'expertise | 5 | OCDE-UA, PNUD, Cameroun, PNDP, RSE |
+| Communications colloques internationaux | 7 | France, Cameroun, Maroc |
 | Séminaires, journées d'étude, workshops | 9 | — |
 
 **Rayonnement** : 8 000+ lectures et 100+ citations recensées sur ResearchGate.

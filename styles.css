@@ -550,3 +550,31 @@ h2 { border-bottom: none; }
 .btn-link-primary:hover, .btn-link-secondary:hover { background: none !important; opacity: 0.75; }
 .cv-download { text-align: left; margin: 1.25rem 0 2rem; }
 .cv-download a { margin-right: 1.25rem; }
+
+/* ---------- Courses section ---------- */
+.access-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.access-card {
+  border: 1px solid var(--ge-line);
+  border-left: 3px solid var(--ge-accent);
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
+  background: var(--ge-bg-soft);
+  font-size: 0.95rem;
+}
+.access-card p:last-child { margin-bottom: 0; }
+.course-meta {
+  border-left: 3px solid var(--ge-accent);
+  background: var(--ge-accent-soft);
+  padding: 0.8rem 1rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+.course-downloads ul { list-style: none; padding-left: 0; }
+.course-downloads li { margin: 0.5rem 0; }
+.course-page .quarto-title-meta { display: none; }
+.qr-print img { border: 1px solid var(--ge-line); padding: 6px; border-radius: 6px; }

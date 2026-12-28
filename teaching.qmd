@@ -1,6 +1,6 @@
 ---
 title: "Enseignement"
-subtitle: "Près de 580 heures de cours depuis 2021, en France et au Cameroun"
+subtitle: "554 heures d'activités pédagogiques depuis 2021, en France et au Cameroun"
 pagetitle: "Enseignement — Georges Ngnouwal Eloundou"
 toc: true
 toc-location: right
@@ -10,55 +10,50 @@ toc-title: "Sur cette page"
 ## Approche pédagogique
 
 ::: {.lead}
-Près de **580 heures de cours** depuis 2021 (hors TD de monitorat 2018–2023), de la Licence au Master, en France et au Cameroun.
+**554 heures d'activités pédagogiques** depuis 2021 (hors TD de monitorat 2019–2023), de la licence au master 2, en France et au Cameroun, soit 569 heures équivalent TD.
 :::
 
-Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entrepreneuriaux et le tutorat de soutenances SAE. Enseignements en **entrepreneuriat, management, accompagnement du changement, business plan, économie durable, contrôle de gestion et finance de marché**.
+Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entrepreneuriaux et le tutorat de soutenances SAE. Enseignements en **entrepreneuriat, management, accompagnement du changement, business plan, gestion de projet, économie durable, contrôle de gestion et finance de marché**.
+
+Les supports des cours et séminaires donnés depuis décembre 2026 sont sur la page [Cours](cours.qmd).
 
 | Établissement | Période | Heures |
 |---------------|---------|-------:|
-| IUT de Villetaneuse (Sorbonne Paris Nord) | 2024–2027 | 414 |
-| Paris School of Business | 2026–2027 | 75 |
+| IUT de Villetaneuse (Sorbonne Paris Nord) | 2024–2027 | 389 |
+| Paris School of Business | 2024–2025 | 75 |
 | Yaoundé School of Economics and Management | 2022–2024 | 60 |
 | Institut Universitaire des Sciences et Techniques de Yaoundé | 2022–2023 | 30 |
-| **Total** | | **579** |
+| **Total** | | **554** |
 
-*L'année 2026–2027 est en cours. Les TD de monitorat (Dschang et Yaoundé II, 2018–2023) ne sont pas comptés.*
+*Tous les enseignements sont des TD, sauf le cours magistral d'économie générale. Les volumes 2026–2027 sont prévisionnels. Les TD de monitorat (Dschang et Yaoundé II, 2019–2023) ne sont pas comptés.*
 
 ---
 
 ## IUT de Villetaneuse — Sorbonne Paris Nord {#iut}
 
-*ATER dans les départements GEA et Informatique (2025–2027) · Vacataire (2024–2025)*
+*ATER dans les départements GEA et Informatique (2025–2027) · Vacataire (2024–2025) · Gestion des emplois du temps du département GEA (2026–2027)*
 
-| Année | Niveau | Cours | Vol. (h) | Effectif |
-|-------|--------|-------|---------:|---------:|
-| 2026–27 | BUT3 | Économie durable (2 groupes) | 30 | 60 |
-| 2026–27 | BUT3 GEII | Entrepreneuriat (4 groupes) | 60 | 103 |
-| 2026–27 | BUT3 GEMA | Accompagnement du changement | 20 | 38 |
-| 2026–27 | BUT3 GEMA | Management des activités / relations commerciales | 50 | 38 |
-| 2026–27 | BUT3 GMIE | Management | 12 | 15 |
-| 2026–27 | BUT3 GEMA | Projet personnel et professionnel | 2 | 23 |
-| 2026–27 | BUT2 GEMA (app.) | Outils et pilotage : business plan | 14 | 10 |
-| 2026–27 | BUT1 GEII | Gestion de projet | 25 | 28 |
-| 2026–27 | BUT1 GEMA | Jury de soutenance SAE | 4 | — |
-| 2025–26 | BUT3 GEII | Entrepreneuriat (4 groupes) | 60 | 103 |
-| 2025–26 | BUT3 GEMA | Accompagnement du changement | 20 | 38 |
-| 2025–26 | BUT3 GEMA | Management des activités / relations commerciales | 50 | 38 |
-| 2025–26 | BUT3 GMIE | Management | 12 | 15 |
-| 2025–26 | BUT3 GEMA | Projet personnel et professionnel | 2 | 23 |
-| 2025–26 | BUT2 GEMA (app.) | Outils et pilotage : business plan | 14 | 10 |
-| 2025–26 | BUT1 GEII | Gestion de projet | 25 | 28 |
-| 2025–26 | BUT1 GEMA | Jury de soutenance SAE | 4 | — |
-| 2024–25 | BUT3 GEMA | Accompagnement du changement | 10 | 12 |
+| Année(s) | Formation | Public | Cours | Groupes | H/groupe | Total (h) |
+|----------|-----------|--------|-------|--------:|---------:|----------:|
+| 2025–27 | BUT3 Info | FI | Entrepreneuriat | 4/an | 15 | 120 |
+| 2025–27 | BUT2 GEMA | FA | Outils et pilotage : business plan | 1/an | 14 | 28 |
+| 2025–27 | BUT3 GEMA | FI et FA | Management des activités : management des relations commerciales | 2/an | 25 | 100 |
+| 2024–27 | BUT3 GEMA | FI et FA | Accompagnement du changement | 2/an | 10 | 60 |
+| 2025–27 | BUT3 GEMA | FI | Projet personnel et professionnel | 1/an | 2 | 4 |
+| 2025–27 | BUT1 GEMA | FI | Jury de soutenance SAE | 1/an | 5 | 10 |
+| 2026–27 | BUT3 Info | FI | Économie durable | 2 | 15 | 30 |
+| 2025–26 | BUT1 Info | FI | Gestion de projet | 1 | 25 | 25 |
+| 2025–26 | BUT3 GMIE | FI | Management | 1 | 12 | 12 |
+
+*FI : formation initiale ; FA : formation en alternance.*
 
 ---
 
 ## Paris School of Business {#psb}
 
-| Année | Niveau | Cours | Vol. (h) | Effectif |
-|-------|--------|-------|---------:|---------:|
-| 2026–27 | Master 2 Management et contrôle de gestion | Contrôle de gestion (3 groupes) | 75 | 135 |
+| Année | Niveau | Cours | Groupes | Total (h) |
+|-------|--------|-------|--------:|----------:|
+| 2024–25 | Master 2 Management et contrôle de gestion | Contrôle de gestion | 3 | 75 |
 
 ---
 
@@ -66,8 +61,8 @@ Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entre
 
 *Département Finance — 2022–2024*
 
-| Année | Niveau | Cours | Vol. (h) | Effectif |
-|-------|--------|-------|---------:|---------:|
+| Année | Niveau | Cours | Total (h) | Effectif |
+|-------|--------|-------|----------:|---------:|
 | 2022–24 | Bachelor 3 | Évaluation des actifs financiers | 30 | 15 |
 | 2022–24 | Bachelor 3 | Gestion de portefeuille | 30 | 15 |
 
@@ -75,20 +70,20 @@ Pédagogie active fondée sur l'étude de cas, l'accompagnement de projets entre
 
 ## Institut Universitaire des Sciences et Techniques de Yaoundé {#iusty}
 
-| Année | Niveau | Cours | Vol. (h) | Effectif |
-|-------|--------|-------|---------:|---------:|
-| 2022–23 | Licence 1 | Économie générale | 30 | 200 |
+| Année | Niveau | Cours | Type | Total (h) | Effectif |
+|-------|--------|-------|------|----------:|---------:|
+| 2022–23 | Licence 1 | Économie générale | CM | 30 | 200 |
 
 ---
 
 ## Monitorat — Universités de Dschang et Yaoundé II {#monitorat}
 
-*Travaux dirigés (2018–2023) :* macroéconomie, microéconomie, statistiques, économie industrielle.
+*Travaux dirigés (2019–2023) :* macroéconomie, microéconomie, statistiques, économie industrielle.
 
 ---
 
 ## Responsabilités pédagogiques & encadrement {#responsabilites}
 
-- **Gestion des emplois du temps (EDT) du département GEA**, IUT de Villetaneuse, 2026–2027.
-- Tutorat de projets entrepreneuriaux et accompagnement de soutenances SAE (BUT3, IUT de Villetaneuse).
-- Jurys de soutenance SAE (BUT1).
+- **Gestion des emplois du temps du département GEA**, IUT de Villetaneuse, 2026–2027.
+- Tutorat de projets entrepreneuriaux et de business plans d'étudiants (BUT 2 et 3).
+- Jurys de soutenance SAE (BUT1 GEMA).

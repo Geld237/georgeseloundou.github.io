@@ -7,6 +7,8 @@ project:
     - "teaching.qmd"
     - "talks.qmd"
     - "cv.qmd"
+    - "cours.qmd"
+    - "cours/**/index.qmd"
     - "en/*.qmd"
   resources:
     - assets/
@@ -29,6 +31,8 @@ website:
         text: Recherche
       - href: teaching.qmd
         text: Enseignement
+      - href: cours.qmd
+        text: Cours
       - href: talks.qmd
         text: Communications
       - href: cv.qmd

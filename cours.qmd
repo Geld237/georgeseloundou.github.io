@@ -1,0 +1,59 @@
+---
+title: "Cours"
+subtitle: "Supports des cours et séminaires donnés à partir de décembre 2026"
+pagetitle: "Cours — Georges Ngnouwal Eloundou"
+listing:
+  id: liste-cours
+  contents: "cours/libre/*/index.qmd"
+  type: table
+  sort: "date desc"
+  fields: [date, title, categories, description]
+  field-display-names:
+    date: "Date"
+    title: "Intitulé"
+    categories: "Type"
+    description: "Contenu"
+  date-format: "D MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+  categories: false
+---
+
+::: {.lead}
+Cette page rassemble les supports des **cours et séminaires donnés à partir de décembre 2026** : diapositives, documents, exercices et liens utiles. Pour les enseignements antérieurs, voir la page [Enseignement](teaching.qmd).
+:::
+
+## Comment accéder à un cours {#acces}
+
+::: {.access-grid}
+::: {.access-card}
+**Accès libre**
+
+Le cours figure dans la liste ci-dessous. Cliquez sur son intitulé pour ouvrir la page et télécharger les supports.
+:::
+
+::: {.access-card}
+**Accès par lien ou QR code**
+
+Certains cours n'apparaissent pas dans la liste. Utilisez le lien ou scannez le QR code communiqué en cours ou par courriel.
+:::
+
+::: {.access-card}
+**Accès avec code**
+
+Certaines pages demandent un code d'accès. Il est donné en cours. Cochez « Se souvenir de moi » pour ne pas le ressaisir.
+:::
+:::
+
+En cas de problème d'accès, écrivez à [g.eloundou@univ-paris13.fr](mailto:g.eloundou@univ-paris13.fr) en précisant le cours et votre groupe.
+
+## Cours et séminaires en accès libre {#liste}
+
+::: {#liste-cours}
+:::
+
+## QR code de la page Cours {#qr}
+
+::: {.qr-print}
+![](assets/qr-page-cours.png){width=160px fig-alt="QR code vers la page Cours"}
+:::
