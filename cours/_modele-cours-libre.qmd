@@ -1,0 +1,28 @@
+---
+# MODÈLE — cours en accès libre (affiché dans la liste de la page Cours)
+# 1. Créez un dossier cours/libre/AAAA-MM-JJ-nom-court/
+# 2. Copiez ce fichier dedans sous le nom index.qmd
+# 3. Déposez les supports (PDF, etc.) dans le même dossier et complétez ci-dessous.
+title: "Intitulé du cours"
+subtitle: "Formation · niveau · établissement"
+date: 2027-01-15
+categories: [Cours]        # ou [Séminaire], [TD], [Atelier]
+description: "Une phrase qui résume le contenu de la séance."
+body-classes: course-page
+---
+
+::: {.course-meta}
+**Date** : … · **Public** : … · **Établissement** : …
+:::
+
+## Supports {#supports}
+
+::: {.course-downloads}
+- [Diapositives (PDF)](diapositives.pdf){.btn-link-primary}
+- [Exercices (PDF)](exercices.pdf){.btn-link-secondary}
+:::
+
+## Programme {#programme}
+
+1. …
+2. …

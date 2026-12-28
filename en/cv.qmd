@@ -16,6 +16,7 @@ toc-title: "Sections"
 ## Education {#education}
 
 **2026 — PhD in Management (international management)** \
+Defended on 3 December 2026 \
 *Entrepreneurship at the margin of the regulatory framework: institutions, valorisation and emigration* \
 Université Sorbonne Paris Nord, CEPN (UR 7234), ERASME team
 
@@ -46,7 +47,7 @@ IUT de Villetaneuse, Université Sorbonne Paris Nord
 Centre d'Études et de Recherche sur les Analyses et Politiques Économiques (CERAPE)
 
 **2024 – present — Associate Researcher** \
-Society for Inclusive and Collaborative Entrepreneurship (S4ICE)
+Society for Inclusive and Collaborative Entrepreneurship (S4ICE) — deputy coordinator of the cultural entrepreneurship survey in 2022
 
 **2022 – present — Associate Researcher · Editorial Board Member** \
 CEREG, University of Yaoundé II
@@ -67,10 +68,11 @@ CEREG, University of Yaoundé II
 | Type | Total | Detail |
 |------|------:|--------|
 | Peer-reviewed journal articles | 18 | incl. 8 CNU B · 6 CNU C |
-| Working papers | 7 | 1 published |
+| Papers under review | 5 | including the job market paper |
+| Published working paper | 1 | SSRN (2022) |
 | Book chapter | 1 | Éditions Cheikh Anta Diop (2024) |
-| Research reports | 6 | PNDP, OECD-AU, CSR |
-| International conference presentations | 6 | France, Cameroon, Morocco |
+| Expert reports | 5 | OECD-AU, UNDP, Cameroon, PNDP, CSR |
+| International conference presentations | 7 | France, Cameroon, Morocco |
 | Seminars, workshops, study days | 9 | — |
 
 **Reach**: 8,000+ reads and 100+ citations on ResearchGate.

@@ -11,7 +11,7 @@ toc-title: "On this page"
 ## Summary
 
 ::: {.lead}
-18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 7 working papers · 1 book chapter · 6 expert reports · 6 international conference presentations.
+18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 5 papers under review · 1 published working paper · 1 book chapter · 5 expert reports · 7 international conference presentations.
 :::
 
 Publications below are organised **by research theme** rather than chronologically. For the chronological list, see the [CV](cv.qmd).
@@ -166,7 +166,7 @@ Infrastructure, decentralisation, nation branding, FDI in times of crisis, indus
 - **What makes women entrepreneurs in the informal sector resilient?** — *International Journal of Entrepreneurial Behaviour and Research* [ABS 3]{.tags}
 - **Institution, natural resources and inequality** — *Resources Policy* [ABS 2]{.tags}
 - **Do social media improve entrepreneurship in developing economies?** — *The Journal of Entrepreneurship* [ABS 1]{.tags}
-- **Effect of entrepreneurship on irregular migration: does regulation matter?**
+- **Entry regulation, entrepreneurship and irregular emigration: evidence from 132 origin countries**
 - **Influence of entrepreneurial perceptions on entrepreneurial activity**
 :::
 

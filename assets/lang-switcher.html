@@ -8,6 +8,11 @@
   var isEN = /\/en\//.test(path);
   var file = path.split('/').pop() || 'index.html';
   if (file.indexOf('.html') === -1) { file = 'index.html'; }
+  /* pages inside the course section (cours/...): the language buttons lead to the Courses page */
+  var inCourse = /\/cours\//.test(path);
+  var brand = document.querySelector('.navbar-brand');
+  var root = brand ? brand.href.replace(/index\.html$/, '') : '';
+  if (inCourse && root) { root = root.replace(/\/$/, '') + '/'; }
 
   var navLinks = document.querySelectorAll('.navbar a.nav-link');
   navLinks.forEach(function (a) {
@@ -16,7 +21,9 @@
       a.classList.add('lang-btn');
       var targetIsEN = label === 'EN';
       if (targetIsEN === isEN) { a.classList.add('lang-active'); }
-      if (targetIsEN) {
+      if (inCourse && root) {
+        a.setAttribute('href', root + (targetIsEN ? 'en/cours.html' : 'cours.html'));
+      } else if (targetIsEN) {
         a.setAttribute('href', isEN ? file : 'en/' + file);
       } else {
         a.setAttribute('href', isEN ? '../' + file : file);
@@ -30,6 +37,7 @@
       'Accueil': 'Home',
       'Recherche': 'Research',
       'Enseignement': 'Teaching',
+      'Cours': 'Courses',
       'Communications': 'Talks',
       'CV': 'CV'
     };

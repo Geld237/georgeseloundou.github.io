@@ -1,0 +1,24 @@
+---
+# MODÈLE — cours réservé (accès par lien, QR code ou code)
+# Ce cours N'APPARAÎT PAS dans la liste de la page Cours.
+# 1. Créez un dossier cours/acces/NOM-DIFFICILE-A-DEVINER/ (par ex. eco-durable-k7q2m9)
+# 2. Copiez ce fichier dedans sous le nom index.qmd et déposez les supports dans le même dossier.
+# 3. Pour exiger un code, ajoutez une ligne dans le secret GitHub COURS_CODES (voir cours/LISEZ-MOI.md).
+title: "Intitulé du cours"
+subtitle: "Formation · niveau · groupe"
+date: 2027-01-15
+search: false
+include-in-header:
+  text: '<meta name="robots" content="noindex, nofollow">'
+body-classes: course-page
+---
+
+::: {.course-meta}
+**Date** : … · **Public** : … · **Groupe** : …
+:::
+
+## Supports {#supports}
+
+::: {.course-downloads}
+- [Diapositives (PDF)](diapositives-x7k2.pdf){.btn-link-primary}
+:::

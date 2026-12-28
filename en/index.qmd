@@ -34,7 +34,7 @@ about:
 Hello, I'm Georges. A development economist and international management researcher, I study how African economies transform, and how their entrepreneurs act, often at the margin of the rules.
 :::
 
-Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord), researcher at CEPN and CEREG. PhD in Economics, completing a doctorate in Management. Two theses: I clearly enjoy defences.
+Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord), researcher at CEPN and CEREG. PhD in Economics (2024) and PhD in Management (2026). Two theses: I clearly enjoy defences.
 
 ::: {.savoirs-list}
 [Know-how]{.sv-label} [Econometrics (panel, ARDL, VAR, VECM), field surveys, teaching management and entrepreneurship.]{.sv-text}
@@ -79,7 +79,7 @@ Teaching and Research Fellow (ATER) at IUT de Villetaneuse (Sorbonne Paris Nord)
 <details>
 <summary>In numbers</summary>
 
-18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 6 expert reports (OECD-AU, UNDP, PNDP) · 100+ citations and 8,000+ reads on ResearchGate · close to 580 teaching hours.
+18 peer-reviewed articles (including 8 CNU B and 6 CNU C) · 5 expert reports (OECD-AU, UNDP, Cameroon, PNDP) · 100+ citations and 8,000+ reads on ResearchGate · 554 teaching hours.
 
 </details>
 

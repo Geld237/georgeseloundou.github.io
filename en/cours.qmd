@@ -1,0 +1,59 @@
+---
+title: "Courses"
+subtitle: "Materials for courses and seminars given from December 2026 onwards"
+pagetitle: "Courses — Georges Ngnouwal Eloundou"
+listing:
+  id: list-courses
+  contents: "../cours/libre/*/index.qmd"
+  type: table
+  sort: "date desc"
+  fields: [date, title, categories, description]
+  field-display-names:
+    date: "Date"
+    title: "Title"
+    categories: "Type"
+    description: "Content"
+  date-format: "D MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+  categories: false
+---
+
+::: {.lead}
+This page gathers the materials of **courses and seminars given from December 2026 onwards**: slides, documents, exercises and useful links. Course pages are mostly in French. For earlier teaching, see the [Teaching](teaching.qmd) page.
+:::
+
+## How to access a course {#access}
+
+::: {.access-grid}
+::: {.access-card}
+**Open access**
+
+The course appears in the list below. Click its title to open the page and download the materials.
+:::
+
+::: {.access-card}
+**Link or QR code**
+
+Some courses are not listed. Use the link or scan the QR code given in class or by email.
+:::
+
+::: {.access-card}
+**Access code**
+
+Some pages ask for an access code, given in class. Tick "Remember me" to avoid typing it again.
+:::
+:::
+
+If you cannot access a course, write to [g.eloundou@univ-paris13.fr](mailto:g.eloundou@univ-paris13.fr), stating the course and your group.
+
+## Open-access courses and seminars {#list}
+
+::: {#list-courses}
+:::
+
+## QR code of the Courses page {#qr}
+
+::: {.qr-print}
+![](../assets/qr-page-cours.png){width=160px fig-alt="QR code to the Courses page"}
+:::

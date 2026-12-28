@@ -1,65 +1,57 @@
 ---
 title: "Teaching"
-subtitle: "Close to 580 teaching hours since 2021, in France and Cameroon"
+subtitle: "554 hours of teaching activities since 2021, in France and Cameroon"
 pagetitle: "Teaching — Georges Ngnouwal Eloundou"
-lang: en
 toc: true
 toc-location: right
 toc-title: "On this page"
 ---
 
-## Teaching philosophy
+## Teaching approach
 
 ::: {.lead}
-Close to **580 teaching hours** since 2021 (excluding tutorials as a teaching assistant, 2018–2023), from undergraduate to Master's level, in France and Cameroon.
+**554 hours of teaching activities** since 2021 (excluding teaching-assistant tutorials, 2019–2023), from first-year undergraduate to Master 2, in France and Cameroon (569 hours in tutorial-hour equivalent).
 :::
 
-Active pedagogy based on case studies, mentoring of entrepreneurial projects and supervision of SAE defences. Courses in **entrepreneurship, management, change management, business planning, sustainable economics, management control and financial markets**.
+Active pedagogy based on case studies, mentoring of entrepreneurial projects and supervision of project defences. Courses in **entrepreneurship, management, change management, business planning, project management, sustainable economics, management control and financial markets**.
+
+Slides and materials for courses and seminars given since December 2026 are on the [Courses](cours.qmd) page.
 
 | Institution | Period | Hours |
 |-------------|--------|------:|
-| IUT de Villetaneuse (Sorbonne Paris Nord) | 2024–2027 | 414 |
-| Paris School of Business | 2026–2027 | 75 |
+| IUT de Villetaneuse (Sorbonne Paris Nord) | 2024–2027 | 389 |
+| Paris School of Business | 2024–2025 | 75 |
 | Yaoundé School of Economics and Management | 2022–2024 | 60 |
 | University Institute of Sciences and Techniques of Yaoundé | 2022–2023 | 30 |
-| **Total** | | **579** |
+| **Total** | | **554** |
 
-*The 2026–2027 year is in progress. Teaching-assistant tutorials (Dschang and Yaoundé II, 2018–2023) are not counted.*
+*All courses are tutorials, except the general economics lecture. 2026–2027 hours are planned. Teaching-assistant tutorials (Dschang and Yaoundé II, 2019–2023) are not counted.*
 
 ---
 
 ## IUT de Villetaneuse — Sorbonne Paris Nord {#iut}
 
-*ATER in the Business Administration (GEA) and Computer Science departments (2025–2027) · Adjunct lecturer (2024–2025)*
+*ATER in the Business Administration (GEA) and Computer Science departments (2025–2027) · Adjunct lecturer (2024–2025) · Timetable management for the GEA department (2026–2027)*
 
-| Year | Level | Course | Hours | Class size |
-|------|-------|--------|------:|-----------:|
-| 2026–27 | BUT3 | Sustainable economics (2 groups) | 30 | 60 |
-| 2026–27 | BUT3 GEII | Entrepreneurship (4 groups) | 60 | 103 |
-| 2026–27 | BUT3 GEMA | Change management | 20 | 38 |
-| 2026–27 | BUT3 GEMA | Business activities and commercial relations management | 50 | 38 |
-| 2026–27 | BUT3 GMIE | Management | 12 | 15 |
-| 2026–27 | BUT3 GEMA | Personal and professional project | 2 | 23 |
-| 2026–27 | BUT2 GEMA (work-study) | Business planning tools | 14 | 10 |
-| 2026–27 | BUT1 GEII | Project management | 25 | 28 |
-| 2026–27 | BUT1 GEMA | SAE defence jury | 4 | — |
-| 2025–26 | BUT3 GEII | Entrepreneurship (4 groups) | 60 | 103 |
-| 2025–26 | BUT3 GEMA | Change management | 20 | 38 |
-| 2025–26 | BUT3 GEMA | Business activities and commercial relations management | 50 | 38 |
-| 2025–26 | BUT3 GMIE | Management | 12 | 15 |
-| 2025–26 | BUT3 GEMA | Personal and professional project | 2 | 23 |
-| 2025–26 | BUT2 GEMA (work-study) | Business planning tools | 14 | 10 |
-| 2025–26 | BUT1 GEII | Project management | 25 | 28 |
-| 2025–26 | BUT1 GEMA | SAE defence jury | 4 | — |
-| 2024–25 | BUT3 GEMA | Change management | 10 | 12 |
+| Year(s) | Programme | Students | Course | Groups | Hours/group | Total (h) |
+|---------|-----------|----------|--------|-------:|------------:|----------:|
+| 2025–27 | BUT3 Computer Science | Initial | Entrepreneurship | 4/yr | 15 | 120 |
+| 2025–27 | BUT2 GEMA | Work-study | Business planning tools | 1/yr | 14 | 28 |
+| 2025–27 | BUT3 GEMA | Initial and work-study | Business activities and commercial relations management | 2/yr | 25 | 100 |
+| 2024–27 | BUT3 GEMA | Initial and work-study | Change management | 2/yr | 10 | 60 |
+| 2025–27 | BUT3 GEMA | Initial | Personal and professional project | 1/yr | 2 | 4 |
+| 2025–27 | BUT1 GEMA | Initial | Project defence jury | 1/yr | 5 | 10 |
+| 2026–27 | BUT3 Computer Science | Initial | Sustainable economics | 2 | 15 | 30 |
+| 2025–26 | BUT1 Computer Science | Initial | Project management | 1 | 25 | 25 |
+| 2025–26 | BUT3 GMIE | Initial | Management | 1 | 12 | 12 |
 
 ---
 
 ## Paris School of Business {#psb}
 
-| Year | Level | Course | Hours | Class size |
-|------|-------|--------|------:|-----------:|
-| 2026–27 | Master 2 Management and Management Control | Management control (3 groups) | 75 | 135 |
+| Year | Level | Course | Groups | Total (h) |
+|------|-------|--------|-------:|----------:|
+| 2024–25 | Master 2 Management and Management Control | Management control | 3 | 75 |
 
 ---
 
@@ -67,8 +59,8 @@ Active pedagogy based on case studies, mentoring of entrepreneurial projects and
 
 *Finance Department — 2022–2024*
 
-| Year | Level | Course | Hours | Class size |
-|------|-------|--------|------:|-----------:|
+| Year | Level | Course | Total (h) | Students |
+|------|-------|--------|----------:|---------:|
 | 2022–24 | Bachelor 3 | Financial asset valuation | 30 | 15 |
 | 2022–24 | Bachelor 3 | Portfolio management | 30 | 15 |
 
@@ -76,20 +68,20 @@ Active pedagogy based on case studies, mentoring of entrepreneurial projects and
 
 ## University Institute of Sciences and Techniques of Yaoundé {#iusty}
 
-| Year | Level | Course | Hours | Class size |
-|------|-------|--------|------:|-----------:|
-| 2022–23 | Licence 1 | General economics | 30 | 200 |
+| Year | Level | Course | Type | Total (h) | Students |
+|------|-------|--------|------|----------:|---------:|
+| 2022–23 | Licence 1 | General economics | Lecture | 30 | 200 |
 
 ---
 
-## Teaching assistant — Universities of Dschang and Yaoundé II {#ta}
+## Teaching assistant — Universities of Dschang and Yaoundé II {#monitorat}
 
-*Tutorials (2018–2023):* macroeconomics, microeconomics, statistics, industrial economics.
+*Tutorials (2019–2023):* macroeconomics, microeconomics, statistics, industrial economics.
 
 ---
 
-## Teaching responsibilities & supervision {#responsibilities}
+## Teaching responsibilities {#responsibilities}
 
-- **Timetable management (EDT) for the Business Administration (GEA) department**, IUT de Villetaneuse, 2026–2027.
-- Mentoring of entrepreneurial projects and supervision of SAE defences (BUT3, IUT de Villetaneuse).
-- SAE defence jury member (BUT1).
+- **Timetable management for the GEA department**, IUT de Villetaneuse, 2026–2027.
+- Mentoring of students' entrepreneurial projects and business plans (BUT 2 and 3).
+- Project defence juries (BUT1 GEMA).

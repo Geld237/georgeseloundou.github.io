@@ -1,0 +1,36 @@
+---
+title: "Nova PDF : le lecteur PDF libre, privé et augmenté par une IA qui tourne sur votre appareil"
+subtitle: "15^e^ webinaire de l'AEGC · Innovation technologique"
+date: 2026-12-29
+categories: [Séminaire]
+description: "Histoire et famille du format PDF, panorama du marché, logiciel libre et science ouverte, présentation et démonstration de Nova PDF."
+image: qr.png
+body-classes: course-page
+---
+
+::: {.course-meta}
+**Date** : mardi 29 décembre 2026, 16 h 30 (heure du Cameroun et de Paris) · **Format** : webinaire en ligne \
+**Organisation** : Association des économistes et gestionnaires du Cameroun (AEGC), 15^e^ webinaire, cycle « Innovation technologique » \
+**Intervenant** : Dr Georges Ngnouwal Eloundou, Université Sorbonne Paris Nord, CEPN
+:::
+
+## Supports {#supports}
+
+::: {.course-downloads}
+- [Télécharger les diapositives (PDF, 43 diapositives, 3,2 Mo)](nova-pdf-webinaire-aegc-2026-12-29.pdf){.btn-link-primary}
+- [Ouvrir Nova PDF dans le navigateur](https://geld237.github.io/nova-pdf/){.btn-link-secondary}
+- [Code source sur GitHub (licence MIT)](https://github.com/Geld237/nova-pdf){.btn-link-secondary}
+:::
+
+## Programme {#programme}
+
+1. **Aux origines du PDF** : le projet Camelot (1990–1991), Acrobat (1993), la norme ISO 32000 (2008).
+2. **La famille PDF et ses cousins** : PDF/A, PDF/X, PDF/UA ; XPS, DjVu, EPUB.
+3. **Le marché** : suites payantes, services en ligne, lecteurs gratuits, logiciels libres.
+4. **Libre et accès ouvert** : les quatre libertés du logiciel libre, l'open source, la déclaration de Budapest (2002).
+5. **Nova PDF** : architecture, fonctionnalités, IA locale, vie privée, limites.
+6. **Démonstration et questions** : à suivre en direct sur [geld237.github.io/nova-pdf](https://geld237.github.io/nova-pdf/).
+
+## QR code de cette page {#qr}
+
+![](qr.png){width=180px fig-alt="QR code vers cette page"}
